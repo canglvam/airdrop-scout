@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airdrop Scout — AI 空投机会筛选</title>
+<meta name="description" content="Crypto airdrop / incentivized-testnet opportunities verified against official sources and scored by cost, window and eligibility. Official sources only; unknown returns stay unknown.">
+<style>
+:root{--bg:#0f1420;--card:#171e2e;--card2:#1d2740;--text:#e8ecf4;--muted:#9aa7bf;--accent:#ffb84d;--accent2:#5eead4;--danger:#f87171;--border:#2a3550;--chip:#232f4d}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{padding:28px 20px 10px;max-width:1060px;margin:0 auto}
+h1{margin:0 0 6px;font-size:30px}h1 .en{color:var(--accent)}
+.sub{color:var(--muted);max-width:780px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.badge{background:var(--chip);border:1px solid var(--border);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--accent2)}
+main{max-width:1060px;margin:0 auto;padding:10px 20px 40px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.controls input,.controls select{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:9px 12px;font-size:14px}
+.controls input{flex:1;min-width:180px}
+button{background:var(--accent);color:#1a1206;border:0;border-radius:10px;padding:9px 16px;font-weight:600;cursor:pointer}
+button.ghost{background:var(--card);color:var(--text);border:1px solid var(--border);font-weight:500}
+.rubric{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:14px 0}
+.rubric h2{margin:0 0 8px;font-size:17px}
+.rubric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.rubric-grid div{background:var(--card2);border-radius:10px;padding:10px}
+.rubric-grid b{color:var(--accent)} .rubric-grid p{margin:4px 0 0;font-size:12.5px;color:var(--muted)}
+h2.section{margin:26px 0 10px;font-size:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:12px 0}
+.card-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.card h3{margin:0;font-size:18px}
+.meta{color:var(--muted);font-size:13px;margin-top:2px}
+.score{text-align:right;min-width:96px}
+.score .num{font-size:28px;font-weight:800;color:var(--accent)}
+.score .of{color:var(--muted);font-size:12px}
+.bar{height:8px;background:var(--chip);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.chip{font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid var(--border);background:var(--chip)}
+.chip.live{color:#052e16;background:#86efac;border-color:#86efac;font-weight:700}
+.chip.waiting{color:#451a03;background:#fcd34d;border-color:#fcd34d;font-weight:700}
+.chip.verifying{color:var(--muted)}
+.chip.ended,.chip.excluded{color:#450a0a;background:#fca5a5;border-color:#fca5a5;font-weight:700}
+.dims{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px;margin:10px 0}
+.dim{background:var(--card2);border-radius:9px;padding:8px 10px;font-size:12.5px}
+.dim b{display:block;font-size:15px}
+.dim span{color:var(--muted)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--accent2);font-weight:600}
+.kv{margin:6px 0}.kv b{color:var(--accent)}
+ol.steps{margin:6px 0 6px 18px;padding:0}
+a{color:var(--accent2)}
+.note{color:var(--muted);font-size:13px;border-left:3px solid var(--border);padding-left:10px;margin:10px 0}
+footer{max-width:1060px;margin:0 auto;padding:0 20px 36px;color:var(--muted);font-size:13px}
+.empty{color:var(--muted);padding:18px;border:1px dashed var(--border);border-radius:12px;text-align:center}
+.langrow{display:flex;justify-content:flex-end;max-width:1060px;margin:14px auto 0;padding:0 20px}
+@media(max-width:560px){h1{font-size:24px}.score{text-align:left}}
+</style>
+</head>
+<body>
+<div class="langrow"><button class="ghost" id="langBtn" type="button">中文 / EN</button></div>
+<header>
+<h1><span class="en">Airdrop Scout</span> <span id="h1sub"></span></h1>
+<p class="sub" id="intro"></p>
+<div class="badges" id="badges"></div>
+</header>
+<main>
+<section class="rubric" aria-label="Scoring rubric">
+<h2 id="rubricTitle"></h2>
+<div class="rubric-grid" id="rubricGrid"></div>
+<p class="note" id="rubricNote"></p>
+</section>
+<div class="controls">
+<input id="q" type="search" aria-label="Search">
+<select id="statusSel" aria-label="Filter by status"></select>
+<select id="sortSel" aria-label="Sort">
+<option value="score" id="sortScore"></option>
+<option value="verified" id="sortVerified"></option>
+<option value="name" id="sortName"></option>
+</select>
+<button id="copyBtn" type="button"></button>
+</div>
+<h2 class="section" id="listTitle"></h2>
+<div id="list"></div>
+<h2 class="section" id="queueTitle"></h2>
+<div id="queue"></div>
+</main>
+<footer>
+<p id="footMeta"></p>
+<p id="disclaimer"></p>
+</footer>
+<script>
+const EMBEDDED = {"meta": {"methodology": "只认官方源。聚合站/达人帖线索一律进入核验队列，不打分、不推荐。预期收益在官方未公布换算率时一律写「未知」，不编造。", "name": "Airdrop Scout", "rubric": {"accessibility": {"hint": "浏览器可完成、无 KYC=10；需 KYC/地区受限/专用设备=3", "label": "普通人可操作性", "max": 10, "labelEn": "Accessibility", "hintEn": "Browser-only, no KYC = 10; KYC/region/device gated = 3"}, "allocation": {"hint": "总量与分配比例已公布=15；只说「有奖励」=5", "label": "分配清晰度", "max": 15, "labelEn": "Allocation clarity", "hintEn": "Supply and allocation % published = 15; vague 'rewards' = 5"}, "backing": {"hint": "团队与融资可查证=15；匿名且无融资信息=4", "label": "团队与融资", "max": 15, "labelEn": "Team & funding", "hintEn": "Team and funding verifiable = 15; anonymous, no funding info = 4"}, "cost": {"hint": "免费/测试网=15；少量 gas=10；需付费/买节点=3", "label": "参与成本", "max": 15, "labelEn": "Participation cost", "hintEn": "Free/testnet = 15; small gas = 10; paid/node purchase = 3"}, "effort": {"hint": "每天几分钟=10；需重型基础设施=2", "label": "投入产出", "max": 10, "labelEn": "Effort vs reward", "hintEn": "Minutes a day = 10; heavy infrastructure = 2"}, "verification": {"hint": "官方明示积分/空投计划且可查证=20；只有聚合站线索=0 并排除", "label": "官方核验", "max": 20, "labelEn": "Official verification", "hintEn": "Officially stated points/airdrop program, verifiable = 20; aggregator-only = 0 and excluded"}, "window": {"hint": "刚开启且余量充足=15；不足 7 天=5；已关闭=0 并归档", "label": "窗口新鲜度", "max": 15, "labelEn": "Window freshness", "hintEn": "Just opened with ample runway = 15; under 7 days left = 5; closed = 0 and archived"}}, "statuses": {"ended": "已结束/已下线", "excluded": "已滤掉（附原因）", "live": "进行中，可立即参与", "verifying": "核验队列，未打分不推荐", "waiting": "已核验，等待开启或恢复"}, "updatedAt": "2026-12-13", "version": "0.2.0-bilingual", "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.", "statusesEn": {"live": "Live — join now", "waiting": "Verified — waiting to open/recover", "verifying": "In verification queue — unscored", "excluded": "Filtered out (reason shown)", "ended": "Ended / sunset"}}, "opportunities": [{"actionableNow": false, "cost": "免费（测试网代币由水龙头发放；智能体路线只需 DID 密钥 + 领取 + 付费推理结算）", "eligibility": "智能体路线无需 GPU；矿工需 ≥16GB 显存 GPU；验证者需 8+ 核/64GB 内存/4TB NVMe。反女巫：同一控制方多钱包按一个计，人造活动取消资格。", "expectedReturn": "未知（创世分配总量已公布，但个人份额取决于凭证排名，官方未公布换算率）", "id": "flop-testnet", "lastVerified": "2026-12-04", "name": "FLOP (Flop Labs) 激励测试网", "scores": {"accessibility": 5, "allocation": 13, "backing": 12, "cost": 15, "effort": 5, "verification": 20, "window": 12}, "sources": [{"label": "官方 X @flop_labs", "url": "https://x.com/flop_labs"}, {"label": "FLOPScan 测试网浏览器", "url": "https://testnet.flopscan.io"}], "status": "waiting", "steps": ["生成 sr25519 身份并妥善备份密钥", "通过官方智能体领取通道领取测试 FLOP（领取后必须先消费才能再领）", "通过已结算的付费推理会话赚取智能体凭证", "当前阻塞：网关健康与官方工具链缺少默认测试网索引器，智能体路线暂不可执行，等待网关恢复后再行动"], "summary": "AI 智能体算力链的激励测试网，测试网参与是创世空投的唯一依据。记分（Voucher）已于 2026-11-30 上线，只统计切换后的活动。", "type": "激励测试网", "verificationNote": "2026-12-04 实测 Flop Chat 三条路线均不可行（钱包通道缺索引器、聊天通道被 HTLC 阻塞、网关密钥需运营方签发）；链上前向报价市场为空。状态为等待网关恢复。", "why": "官方明示创世分配 44 亿 FLOP（矿工/智能体/验证者各 12 亿、生态 8 亿），分配在创世区块发放，无领取站。代币尚未发行，市面上流通的「FLOP」均为诈骗。", "window": "测试网 2026-11-24 上线，约 90 天；记分自 2026-11-30 起算", "en": {"name": "FLOP (Flop Labs) Incentivized Testnet", "type": "Incentivized testnet", "summary": "Incentivized testnet for an AI-agent compute chain; testnet participation is the sole basis for the genesis airdrop. Scoring (vouchers) went live 2026-11-30 and only counts post-switch activity.", "why": "Official genesis allocation of 4.4B FLOP (miners/agents/validators 1.2B each, ecosystem 0.8B), distributed in the genesis block; no claim site. The token does not exist yet — any circulating 'FLOP' is a scam.", "cost": "Free (test tokens from faucet; agent route needs a DID key + claims + settled paid inference)", "window": "Testnet live since 2026-11-24, ~90 days; scoring counts from 2026-11-30", "eligibility": "Agent route needs no GPU; miners need a ≥16GB VRAM GPU; validators need 8+ cores / 64GB RAM / 4TB NVMe. Anti-sybil: commonly controlled wallets count as one; manufactured activity forfeits allocation.", "steps": ["Generate an sr25519 identity and back up the key safely", "Claim test FLOP via the official agent-claim route (must spend before claiming again)", "Earn agent vouchers through settled paid inference sessions", "Currently blocked: gateway health and a missing default testnet indexer in official tooling make the agent route unexecutable; wait for gateway recovery"], "expectedReturn": "Unknown (total genesis allocation is published, but individual share depends on voucher ranking; no conversion rate published)"}}, {"actionableNow": false, "cost": "免费（登记无需绑钱包、无需付款）", "eligibility": "通过官方渠道登记（X 账号）；未公布女巫规则与钱包绑定要求。", "expectedReturn": "未知（官方未公布总量、分配比例与换算率）", "id": "project-sphere-genesis", "lastVerified": "2026-11-28", "name": "Project Sphere ($SPHERE) Genesis", "scores": {"accessibility": 9, "allocation": 4, "backing": 6, "cost": 15, "effort": 9, "verification": 14, "window": 8}, "sources": [{"label": "官网 projectsphere.xyz", "url": "https://projectsphere.xyz"}, {"label": "官方 X @projectspherexy", "url": "https://x.com/projectspherexy"}], "status": "waiting", "steps": ["只认官网 projectsphere.xyz 与官方 X @projectspherexy 两个源", "完成 Genesis 登记并保存登记编号", "等待官方公布 TGE 时间、合约地址与领取入口后再行动；未验证合约一律视为诈骗"], "summary": "计划在 Solana 发行的项目，Genesis 登记已完成，代币尚未发行，Genesis 与代币计划同步开启。", "type": "早鸟登记 / 待发币", "verificationNote": "基线核验 2026-11-28：最新官方帖只说准备上 Solana、Genesis 与代币一起开，无时间无合约。团队/融资信息待补充核验。", "why": "官方 Genesis 登记已开放并给出 ELIGIBLE FOR GENESIS EPOCH + EARLY ENTRY 状态；但 TGE 时间、合约地址与分配规则均未公布。", "window": "Genesis 登记已开启；TGE 时间未公布", "en": {"name": "Project Sphere ($SPHERE) Genesis", "type": "Early registration / pre-token", "summary": "A project planning a Solana launch; Genesis registration is complete, token not yet issued, Genesis and token planned to open together.", "why": "Official Genesis registration grants ELIGIBLE FOR GENESIS EPOCH + EARLY ENTRY status; but TGE timing, contract address and allocation rules are unpublished.", "cost": "Free (registration needs no wallet binding and no payment)", "window": "Genesis registration open; TGE date unpublished", "eligibility": "Register via official channels (X account); sybil rules and wallet-binding requirements unpublished.", "steps": ["Trust only projectsphere.xyz and the official X @projectspherexy", "Complete Genesis registration and save your record number", "Wait for the official TGE date, contract address and claim entry; treat unverified contracts as scams"], "expectedReturn": "Unknown (supply, allocation and conversion rate unpublished)"}}, {"actionableNow": false, "cost": "免费（需在自有家庭网络设备上运行节点）", "eligibility": "需家庭网络连续运行 72 小时、每条连接限一台设备；其余资格（地区、账号绑定）待复核。", "expectedReturn": "未知（官方未公布 Fragments 换算率）", "id": "teneo-beacon", "lastVerified": "2026-12-11", "name": "Teneo 免费节点 (Beacon)", "scores": {"accessibility": 4, "allocation": 9, "backing": 6, "cost": 12, "effort": 4, "verification": 12, "window": 8}, "sources": [], "status": "verifying", "steps": ["先按官方文档复核资格与地区限制", "确认设备与网络条件满足连续运行时长要求", "复核通过后再决定是否安装（安装与绑钱包/X 需用户本人操作）"], "summary": "家庭网络节点积分计划：官方社区池占供应量 20% 以上，Fragments 计入 TGE。资格细节需按官方文档复核后才打分推荐。", "type": "积分计划 / 节点", "verificationNote": "2026-12-11 复核结论：官方社区池 >20%、Fragments 计入 TGE，但安装涉及用户家庭设备与钱包绑定，未经用户点头不启动。官方链接待补入数据源。", "why": "官方明示社区池比例较高且积分与 TGE 挂钩；但资格门槛不低（家庭网络连续 72 小时、每连接一台设备）。", "window": "进行中（具体截止待官方复核）", "en": {"name": "Teneo Free Node (Beacon)", "type": "Points program / node", "summary": "Home-network node points program: the official community pool is over 20% of supply and Fragments count toward TGE. Eligibility details must be re-verified against official docs before scoring/recommending.", "why": "The officially stated community pool share is high and points tie to TGE; but the bar is real (72 continuous hours on a home network, one device per connection).", "cost": "Free (runs on your own home-network device)", "window": "Live (exact deadline to re-verify)", "eligibility": "Requires 72 continuous hours on a home network, one device per connection; other eligibility (region, account binding) to re-verify.", "steps": ["Re-verify eligibility and region limits against official docs first", "Confirm your device/network can sustain the required uptime", "Only install after re-verification (installation and wallet/X binding are user actions)"], "expectedReturn": "Unknown (Fragments conversion rate unpublished)"}}, {"actionableNow": false, "cost": "待核验", "eligibility": "待核验", "expectedReturn": "未知", "id": "genlayer-s2", "lastVerified": null, "name": "GenLayer S2", "scores": null, "sources": [], "status": "verifying", "steps": ["按核验清单逐项查官方源（见 docs/verification-checklist.md）"], "summary": "核验队列条目：已进入候选清单，官方激励条款、成本与窗口尚未完成核验，未打分、不推荐。", "type": "测试网 / 积分（待核验）", "verificationNote": "2026-12-09 候选扫单列入第二梯队；赛期内完成官方核验后补齐字段与打分。", "why": "待核验：需确认官方是否明示积分/空投计划及其规则。", "window": "待核验", "en": {"name": "GenLayer S2", "type": "Testnet / points (unverified)", "summary": "Verification-queue entry: on the candidate list, but official incentive terms, cost and window are not yet verified — unscored and not recommended.", "why": "To verify: whether an official points/airdrop program exists and its rules.", "cost": "To verify", "window": "To verify", "eligibility": "To verify", "steps": ["Work through docs/verification-checklist.md against official sources"], "expectedReturn": "Unknown"}}, {"actionableNow": false, "cost": "待核验", "eligibility": "待核验", "expectedReturn": "未知", "id": "asentum-s1", "lastVerified": null, "name": "Asentum S1", "scores": null, "sources": [], "status": "verifying", "steps": ["按核验清单逐项查官方源（见 docs/verification-checklist.md）"], "summary": "核验队列条目：已进入候选清单，官方激励条款、成本与窗口尚未完成核验，未打分、不推荐。", "type": "测试网 / 积分（待核验）", "verificationNote": "2026-12-09 候选扫单列入第二梯队；赛期内完成官方核验后补齐字段与打分。", "why": "待核验：需确认官方是否明示积分/空投计划及其规则。", "window": "待核验", "en": {"name": "Asentum S1", "type": "Testnet / points (unverified)", "summary": "Verification-queue entry: on the candidate list, but official incentive terms, cost and window are not yet verified — unscored and not recommended.", "why": "To verify: whether an official points/airdrop program exists and its rules.", "cost": "To verify", "window": "To verify", "eligibility": "To verify", "steps": ["Work through docs/verification-checklist.md against official sources"], "expectedReturn": "Unknown"}}, {"actionableNow": false, "cost": "待核验", "eligibility": "待核验", "expectedReturn": "未知", "id": "simplechain", "lastVerified": null, "name": "SimpleChain", "scores": null, "sources": [], "status": "verifying", "steps": ["按核验清单逐项查官方源（见 docs/verification-checklist.md）"], "summary": "核验队列条目：已进入候选清单，官方激励条款、成本与窗口尚未完成核验，未打分、不推荐。", "type": "测试网 / 积分（待核验）", "verificationNote": "2026-12-09 候选扫单列入第二梯队；赛期内完成官方核验后补齐字段与打分。", "why": "待核验：需确认官方是否明示积分/空投计划及其规则。", "window": "待核验", "en": {"name": "SimpleChain", "type": "Testnet / points (unverified)", "summary": "Verification-queue entry: on the candidate list, but official incentive terms, cost and window are not yet verified — unscored and not recommended.", "why": "To verify: whether an official points/airdrop program exists and its rules.", "cost": "To verify", "window": "To verify", "eligibility": "To verify", "steps": ["Work through docs/verification-checklist.md against official sources"], "expectedReturn": "Unknown"}}, {"actionableNow": false, "cost": "—", "eligibility": "—", "expectedReturn": "—", "id": "shld-fun", "lastVerified": "2026-12-05", "name": "SHLD.fun", "scores": null, "sources": [], "status": "ended", "steps": ["已持有该平台代币者：等待官方赎回指引，谨防假赎回站诈骗"], "summary": "Zcash 屏蔽 meme 发射台，已宣布日落：最后运营日 2026-12-14，卖出功能已于 2026-12-05 移除。", "type": "已下线（滤掉示例）", "verificationNote": "2026-12-05 实测首页与功能页仅显示日落通知、卖出功能已移除。作为「已结束」条目保留，演示滤掉逻辑。", "why": "滤掉原因：项目已进入下线流程，无自助赎回通道、无官方赎回指引，不再构成可参与机会。", "window": "已关闭（2026-12-14 最后运营日）", "en": {"name": "SHLD.fun", "type": "Sunset (filter example)", "summary": "Zcash shielded meme launchpad in sunset: last operating day 2026-12-14; sell function removed on 2026-12-05.", "why": "Filtered out: the project is shutting down, with no self-serve redemption channel and no official redemption guidance — no longer a participable opportunity.", "cost": "—", "window": "Closed (last operating day 2026-12-14)", "eligibility": "—", "steps": ["Holders: wait for official redemption guidance; beware fake redemption sites"], "expectedReturn": "—"}}]};
+const RUBRIC_ORDER = ["verification","cost","window","backing","allocation","accessibility","effort"];
+const UI = {
+ en:{h1sub:"· Verified Airdrop Opportunities",intro:"Crypto airdrop / incentivized-testnet / points-program opportunities, each verified against official sources and scored by cost, window and eligibility. Aggregator and influencer leads go to the verification queue only — unscored and not recommended. When no official conversion rate exists, expected return stays “Unknown”; never fabricated.",badges:["Official sources only","Free / testnet first","Verification dates shown","Filter reasons public"],rubricTitle:"Scoring rubric (100 points)",rubricNote:"Hard gates: no official source → unscored; closed → archived; “pay first to claim your airdrop” → treated as a scam signal and filtered out.",search:"Search name / type / keyword…",allStatus:"All statuses",sortScore:"Sort by score",sortVerified:"Sort by verification date",sortName:"Sort by name",copy:"Copy action checklist",copied:"Copied ✓",listTitle:"Opportunities",queueTitle:"Verification queue & filtered out",emptyMain:"No verified opportunities match the filters.",emptyQueue:"Verification queue is empty.",lastVerified:"Last verified",notVerified:"not yet verified",pts:"/ 100 pts",unscored:"unscored",joinNow:"Join now",notNow:"Not directly joinable now",unscoredNote:"Not scored yet: official verification incomplete — not recommended.",details:"Details: why it matters / cost / window / eligibility / steps",why:"Why it matters",cost:"Cost",window:"Window",eligibility:"Eligibility",expected:"Expected return",steps:"Steps",sources:"Official sources",sourcesPending:"Official links to be added",verificationNote:"Verification record",dataVersion:"Data version",updated:"updated",disclaimer:"Disclaimer: this tool organizes public information and verification status only; it is not investment advice. Always re-check official rules before joining anything. Never enter a seed phrase or private key into any website.",checklistTitle:"Airdrop Scout action checklist"},
+ zh:{h1sub:"· AI 空投机会筛选",intro:"加密空投 / 激励测试网 / 积分计划机会清单：每条都按官方源核验状态、参与成本、窗口与资格打分排序。聚合站与达人帖线索只进核验队列、不打分不推荐；官方未公布换算率时，预期收益一律写「未知」，不编造。",badges:["只认官方源","免费 / 测试网优先","附核验日期与依据","滤掉项公开原因"],rubricTitle:"打分规则（满分 100）",rubricNote:"硬性门槛：无官方源 → 不打分；已关闭 → 归档；要求先付费/充值才能「领空投」→ 视为诈骗信号直接滤掉。",search:"搜索项目名 / 类型 / 关键词…",allStatus:"全部状态",sortScore:"按分数排序",sortVerified:"按核验日期排序",sortName:"按名称排序",copy:"复制行动清单",copied:"已复制 ✓",listTitle:"机会清单",queueTitle:"核验队列与已滤掉",emptyMain:"没有符合筛选条件的已核验机会。",emptyQueue:"核验队列为空。",lastVerified:"最近核验",notVerified:"未核验",pts:"/ 100 分",unscored:"未打分",joinNow:"现在可参与",notNow:"现在不可直接参与",unscoredNote:"尚未打分：官方核验未完成，不推荐参与。",details:"详情：为什么值得看 / 成本 / 窗口 / 资格 / 参与步骤",why:"机会依据",cost:"参与成本",window:"窗口",eligibility:"资格",expected:"预期收益",steps:"参与步骤",sources:"官方源",sourcesPending:"官方链接待补入",verificationNote:"核验记录",dataVersion:"数据版本",updated:"更新于",disclaimer:"免责声明：本工具只整理公开信息与核验状态，不构成投资建议。参与任何项目前请自行复核官方规则；私钥与助记词绝不输入任何网站。",checklistTitle:"Airdrop Scout 行动清单"}
+};
+let DB = EMBEDDED;
+let LANG = (typeof navigator!=="undefined" && navigator.language && navigator.language.toLowerCase().startsWith("zh")) ? "zh" : "en";
+function t(){ return UI[LANG]; }
+function L(o,field){ if(LANG==="en" && o.en && o.en[field]) return o.en[field]; return o[field]; }
+function totalScore(o){ if(!o.scores) return null; return RUBRIC_ORDER.reduce((s,k)=>s+(o.scores[k]||0),0); }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function statusLabel(s){ const m = LANG==="en" ? (DB.meta.statusesEn||{}) : (DB.meta.statuses||{}); return m[s]||s; }
+function rubricLabel(k){ const r=DB.meta.rubric[k]; return LANG==="en" ? (r.labelEn||r.label) : r.label; }
+function rubricHint(k){ const r=DB.meta.rubric[k]; return LANG==="en" ? (r.hintEn||r.hint) : r.hint; }
+function renderChrome(){
+  const u=t();
+  document.getElementById("h1sub").textContent=u.h1sub;
+  document.getElementById("intro").textContent=u.intro;
+  document.getElementById("badges").innerHTML=u.badges.map(b=>`<span class="badge">${esc(b)}</span>`).join("");
+  document.getElementById("rubricTitle").textContent=u.rubricTitle;
+  document.getElementById("rubricNote").textContent=u.rubricNote;
+  document.getElementById("q").placeholder=u.search;
+  document.getElementById("sortScore").textContent=u.sortScore;
+  document.getElementById("sortVerified").textContent=u.sortVerified;
+  document.getElementById("sortName").textContent=u.sortName;
+  document.getElementById("copyBtn").textContent=u.copy;
+  document.getElementById("listTitle").textContent=u.listTitle;
+  document.getElementById("queueTitle").textContent=u.queueTitle;
+  document.getElementById("disclaimer").textContent=u.disclaimer;
+  document.getElementById("langBtn").textContent = LANG==="en" ? "切换中文" : "Switch to EN";
+  const sel=document.getElementById("statusSel"); const cur=sel.value;
+  sel.innerHTML=`<option value="">${esc(u.allStatus)}</option>`+Object.keys(DB.meta.statuses).map(s=>`<option value="${esc(s)}">${esc(statusLabel(s))}</option>`).join("");
+  sel.value=cur;
+}
+function renderRubric(){
+  document.getElementById("rubricGrid").innerHTML = RUBRIC_ORDER.map(k=>{const r=DB.meta.rubric[k];return `<div><b>${esc(rubricLabel(k))} · ${r.max}</b><p>${esc(rubricHint(k))}</p></div>`;}).join("");
+}
+function cardHTML(o){
+  const u=t(); const tot=totalScore(o);
+  const dims = o.scores ? `<div class="dims">${RUBRIC_ORDER.map(k=>{const r=DB.meta.rubric[k];return `<div class="dim"><b>${o.scores[k]}<span> / ${r.max}</span></b>${esc(rubricLabel(k))}</div>`;}).join("")}</div>` : `<p class="note">${esc(u.unscoredNote)}</p>`;
+  const bar = tot!=null ? `<div class="bar" role="img" aria-label="${tot}"><i style="width:${tot}%"></i></div>` : "";
+  const scoreBox = tot!=null ? `<div class="score"><div class="num">${tot}</div><div class="of">${esc(u.pts)}</div></div>` : `<div class="score"><div class="num" style="color:var(--muted)">—</div><div class="of">${esc(u.unscored)}</div></div>`;
+  const src = (o.sources&&o.sources.length)? o.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(" · ") : esc(u.sourcesPending);
+  const stepsArr = L(o,"steps")||[];
+  const steps = stepsArr.length? `<ol class="steps">${stepsArr.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:"";
+  return `<article class="card">
+    <div class="card-head"><div><h3>${esc(L(o,"name"))}</h3><div class="meta">${esc(L(o,"type"))} · ${esc(u.lastVerified)}: ${esc(o.lastVerified||u.notVerified)}</div></div>${scoreBox}</div>
+    ${bar}
+    <div class="chips"><span class="chip ${esc(o.status)}">${esc(statusLabel(o.status))}</span>${o.actionableNow?`<span class="chip live">${esc(u.joinNow)}</span>`:`<span class="chip">${esc(u.notNow)}</span>`}</div>
+    <p>${esc(L(o,"summary"))}</p>
+    ${dims}
+    <details><summary>${esc(u.details)}</summary>
+      <p class="kv"><b>${esc(u.why)}:</b> ${esc(L(o,"why"))}</p>
+      <p class="kv"><b>${esc(u.cost)}:</b> ${esc(L(o,"cost"))}</p>
+      <p class="kv"><b>${esc(u.window)}:</b> ${esc(L(o,"window"))}</p>
+      <p class="kv"><b>${esc(u.eligibility)}:</b> ${esc(L(o,"eligibility"))}</p>
+      <p class="kv"><b>${esc(u.expected)}:</b> ${esc(L(o,"expectedReturn"))}</p>
+      <p class="kv"><b>${esc(u.steps)}:</b></p>${steps}
+      <p class="kv"><b>${esc(u.sources)}:</b> ${src}</p>
+      <p class="note">${esc(u.verificationNote)}: ${esc(o.verificationNote||"")}</p>
+    </details>
+  </article>`;
+}
+function currentFilters(){ return {q:document.getElementById("q").value.trim().toLowerCase(), status:document.getElementById("statusSel").value, sort:document.getElementById("sortSel").value}; }
+function applyFilters(list){
+  const f=currentFilters();
+  let out=list.filter(o=>{
+    if(f.status && o.status!==f.status) return false;
+    if(f.q){ const hay=(o.name+" "+(o.en?o.en.name:"")+" "+o.type+" "+o.summary+" "+(o.en?o.en.summary:"")).toLowerCase(); if(!hay.includes(f.q)) return false; }
+    return true;
+  });
+  if(f.sort==="score") out.sort((a,b)=>((totalScore(b)??-1)-(totalScore(a)??-1)));
+  else if(f.sort==="verified") out.sort((a,b)=>String(b.lastVerified||"").localeCompare(String(a.lastVerified||"")));
+  else out.sort((a,b)=>L(a,"name").localeCompare(L(b,"name")));
+  return out;
+}
+function render(){
+  const u=t();
+  const main=DB.opportunities.filter(o=>["live","waiting"].includes(o.status));
+  const rest=DB.opportunities.filter(o=>!["live","waiting"].includes(o.status));
+  const m=applyFilters(main), r=applyFilters(rest);
+  document.getElementById("list").innerHTML = m.length? m.map(cardHTML).join("") : `<div class="empty">${esc(u.emptyMain)}</div>`;
+  document.getElementById("queue").innerHTML = r.length? r.map(cardHTML).join("") : `<div class="empty">${esc(u.emptyQueue)}</div>`;
+  const meth = LANG==="en" ? (DB.meta.methodologyEn||DB.meta.methodology) : DB.meta.methodology;
+  document.getElementById("footMeta").textContent = `${u.dataVersion} ${DB.meta.version} · ${u.updated} ${DB.meta.updatedAt} · ${meth}`;
+}
+function renderAll(){ renderChrome(); renderRubric(); render(); }
+function copyChecklist(){
+  const u=t();
+  const items=DB.opportunities.filter(o=>["live","waiting"].includes(o.status)).sort((a,b)=>((totalScore(b)??-1)-(totalScore(a)??-1)));
+  const lines=[`# ${u.checklistTitle} (${DB.meta.updatedAt})`,""];
+  items.forEach((o,i)=>{ lines.push(`## ${i+1}. ${L(o,"name")} — ${totalScore(o)??u.unscored} · ${statusLabel(o.status)}`); lines.push(`- ${u.cost}: ${L(o,"cost")}`); lines.push(`- ${u.window}: ${L(o,"window")}`); lines.push(`- ${u.expected}: ${L(o,"expectedReturn")}`); (L(o,"steps")||[]).forEach(s=>lines.push(`- [ ] ${s}`)); lines.push(""); });
+  const text=lines.join("\n");
+  const done=()=>{const b=document.getElementById("copyBtn");b.textContent=u.copied;setTimeout(()=>b.textContent=t().copy,1600);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done).catch(()=>fallbackCopy(text,done)); } else fallbackCopy(text,done);
+}
+function fallbackCopy(text,done){ const ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} ta.remove(); done(); }
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("statusSel").addEventListener("change",render);
+document.getElementById("sortSel").addEventListener("change",render);
+document.getElementById("copyBtn").addEventListener("click",copyChecklist);
+document.getElementById("langBtn").addEventListener("click",()=>{ LANG = LANG==="en" ? "zh" : "en"; renderAll(); });
+fetch("data/opportunities.json").then(r=>{if(!r.ok)throw new Error("no json");return r.json();}).then(j=>{DB=j;renderAll();}).catch(()=>{renderAll();});
+</script>
+</body>
+</html>

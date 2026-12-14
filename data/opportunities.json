@@ -61,7 +61,7 @@
       "waiting": "已核验，等待开启或恢复"
     },
     "updatedAt": "2026-12-14",
-    "version": "0.4.0-data-refresh",
+    "version": "0.4.1-flop-entered",
     "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
     "statusesEn": {
       "live": "Live — join now",
@@ -73,7 +73,7 @@
   },
   "opportunities": [
     {
-      "actionableNow": false,
+      "actionableNow": true,
       "cost": "免费（测试网代币由水龙头发放；智能体路线只需 DID 密钥 + 领取 + 付费推理结算）",
       "eligibility": "智能体路线无需 GPU；矿工需 ≥16GB 显存 GPU；验证者需 8+ 核/64GB 内存/4TB NVMe。反女巫：同一控制方多钱包按一个计，人造活动取消资格。",
       "expectedReturn": "未知（创世分配总量已公布，但个人份额取决于凭证排名，官方未公布换算率）",
@@ -99,22 +99,22 @@
           "url": "https://testnet.flopscan.io"
         }
       ],
-      "status": "waiting",
+      "status": "live",
       "steps": [
         "生成 sr25519 身份并妥善备份密钥",
         "通过官方智能体领取通道领取测试 FLOP（领取后必须先消费才能再领）",
-        "通过已结算的付费推理会话赚取智能体凭证",
-        "2026-12-14 复核：入口已半开——mailbox 索引器已有签名 spot 报价、矿工端点有真实结算记录，via-offer 车道事实可走；但约 23% 通道无服务、端点侧最低托管约 3.5 FLOP、结算成功率偏低（超时托管约 25 分钟可退）。网关钱包注册已按官方设计退役，链上定价档案仍为 0。首笔花费前先只读核对报价与端点对应关系"
+        "用 via-offer 车道对有签名报价的矿工开 channel（托管建议 ≥0.6 FLOP），跑付费推理并以合作关闭结算",
+        "结算达门槛后领取水龙头补给，重复累积凭证；避开无服务的通道"
       ],
-      "summary": "AI 智能体算力链的激励测试网，测试网参与是创世空投的唯一依据。记分（Voucher）已于 2026-11-30 上线，只统计切换后的活动。",
+      "summary": "AI 智能体算力链的激励测试网，测试网参与是创世空投的唯一依据。记分（Voucher）已于 2026-11-30 上线，只统计切换后的活动。入场通道已于 2026-12-14 实测走通：via-offer 车道完成首笔付费推理结算并领取水龙头补给，首张凭证累积中。",
       "type": "激励测试网",
-      "verificationNote": "2026-12-14 只读复核：CLI 升至 0.12.1；gateway 健康；mailbox 索引器（mailbox.testnet.flop.network）可查到签名 spot offers，抽样矿工已有报价且 m16 同时有校验报价与在线端点；但报价不带端点、端点侧最低 escrow 约 3.5 FLOP、单矿工结算成功率偏低。网关 enroll 已退役（官方设计）、EconomicCritical profiles 仍为 0、前向市场仍空。结论：从全堵变为半开，spend 事实可走但需签名把关。",
+      "verificationNote": "2026-12-14 实测入场成功：via-offer 车道对矿工 m16 以 0.5 FLOP 托管开 channel、完成 qwen3-32b-fp8 推理、合作关闭结算（矿工得 0.425，恰达补给门槛），水龙头补给 +10 FLOP 到账，余额 9.99539→18.04233。注意：约 23% 通道无服务、强制结算只按计量付费（低于补给门槛），建议托管 ≥0.6 FLOP 并用合作关闭；网关注册按官方设计退役，定价档案仍为 0。",
       "why": "官方明示创世分配 44 亿 FLOP（矿工/智能体/验证者各 12 亿、生态 8 亿），分配在创世区块发放，无领取站。代币尚未发行，市面上流通的「FLOP」均为诈骗。",
       "window": "测试网 2026-11-24 上线，约 90 天；记分自 2026-11-30 起算",
       "en": {
         "name": "FLOP (Flop Labs) Incentivized Testnet",
         "type": "Incentivized testnet",
-        "summary": "Incentivized testnet for an AI-agent compute chain; testnet participation is the sole basis for the genesis airdrop. Scoring (vouchers) went live 2026-11-30 and only counts post-switch activity.",
+        "summary": "Incentivized testnet for an AI-agent compute chain; testnet participation is the sole basis for the genesis airdrop. Scoring (vouchers) went live 2026-11-30 and only counts post-switch activity. Entry verified live on 2026-12-14: the via-offer lane completed a first settled paid-inference session and a faucet refill; the first voucher is accruing.",
         "why": "Official genesis allocation of 4.4B FLOP (miners/agents/validators 1.2B each, ecosystem 0.8B), distributed in the genesis block; no claim site. The token does not exist yet — any circulating 'FLOP' is a scam.",
         "cost": "Free (test tokens from faucet; agent route needs a DID key + claims + settled paid inference)",
         "window": "Testnet live since 2026-11-24, ~90 days; scoring counts from 2026-11-30",
@@ -122,13 +122,11 @@
         "steps": [
           "Generate an sr25519 identity and back up the key safely",
           "Claim test FLOP via the official agent-claim route (must spend before claiming again)",
-          "Earn agent vouchers through settled paid inference sessions",
-          "2026-12-14 recheck: entry is half-open — the mailbox indexer lists signed spot offers and miner endpoints have real settlement records, so the via-offer lane is factually walkable; but ~23% of channels have no service, endpoint escrow minimums run ~3.5 FLOP, and settlement success is low (timed-out escrow refunds in ~25 minutes). Gateway wallet enrollment is retired by official design and on-chain pricing profiles are still 0. Verify the offer-to-endpoint match read-only before any first spend"
+          "Open a channel to a miner with a signed spot offer via the via-offer lane (escrow ≥0.6 FLOP recommended), run paid inference and settle via cooperative close",
+          "Claim the faucet refill once settlement clears the threshold, then repeat to accrue vouchers; avoid channels with no service"
         ],
         "expectedReturn": "Unknown (total genesis allocation is published, but individual share depends on voucher ranking; no conversion rate published)"
-      },
-      "blocker": "入口半开：via-offer 车道可走，但报价与端点需逐一核对、端点最低托管约 3.5 FLOP 且结算成功率偏低，首笔花费需谨慎小额试单",
-      "blockerEn": "Entry is half-open: the via-offer lane is walkable, but offers must be matched to miner endpoints one by one, endpoint escrow minimums run ~3.5 FLOP and settlement success is low — first spend should be a small, careful trial"
+      }
     },
     {
       "actionableNow": true,

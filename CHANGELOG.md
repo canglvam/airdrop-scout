@@ -2,6 +2,9 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.4.1 — 2026-12-14 (FLOP entry verified live)
+- FLOP moved from "waiting / not yet" to "live — joinable now": the via-offer entry route was executed end-to-end on 2026-12-14 (0.5 FLOP escrow channel to miner m16, settled paid inference via cooperative close, +10 FLOP faucet refill, first voucher accruing). Card now documents the working route, the ≥0.6 FLOP escrow recommendation and the cooperative-close requirement instead of a blocker.
+
 ## v0.4.0 — 2026-12-14 (data refresh: verification queue cleared)
 - Re-verified every entry against official sources on 2026-12-14 and shipped the results instead of leaving judges a Dec-4 snapshot:
   - **FLOP** updated from "fully blocked" to the verified half-open state: signed spot offers in the mailbox indexer and miner endpoints with real settlements make the via-offer lane walkable, but ~23% of channels have no service, endpoint escrow minimums run ~3.5 FLOP and settlement success is low; gateway enrollment retired by design, pricing profiles still 0. Score unchanged (82) — the entry route improved, the evidence bar did not move.

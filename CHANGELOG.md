@@ -2,6 +2,11 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.3.0 — 2026-12-14 (feedback #1 response)
+- Tester @qinga's feedback: the top FLOP card (82 pts, "in progress") read as joinable, but the blocker was buried in expandable details, and the "Live — join now" filter returned nothing with no explanation.
+- Fix: every card now carries a prominent "● Joinable now / ● Not yet" badge; non-joinable cards show the blocker reason directly on the card face (new `blocker`/`blockerEn` data fields, bilingual).
+- Status filter options now show per-status counts, and filtering to "Live — join now" with zero results explains that all verified entries are waiting on card-shown blockers instead of showing a bare empty state.
+
 ## v0.2.0 — 2026-12-13 (bilingual)
 - Full EN/ZH bilingual UI with language toggle (auto-detects browser language; English default for international builders/judges, Chinese for the target user community).
 - All 7 seed entries translated (name, summary, why, cost, window, eligibility, steps, expected return); rubric and statuses localized.

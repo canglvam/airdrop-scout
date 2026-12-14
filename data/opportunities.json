@@ -60,8 +60,8 @@
       "verifying": "核验队列，未打分不推荐",
       "waiting": "已核验，等待开启或恢复"
     },
-    "updatedAt": "2026-12-13",
-    "version": "0.2.0-bilingual",
+    "updatedAt": "2026-12-14",
+    "version": "0.3.0-feedback1",
     "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
     "statusesEn": {
       "live": "Live — join now",
@@ -126,7 +126,9 @@
           "Currently blocked: gateway health and a missing default testnet indexer in official tooling make the agent route unexecutable; wait for gateway recovery"
         ],
         "expectedReturn": "Unknown (total genesis allocation is published, but individual share depends on voucher ranking; no conversion rate published)"
-      }
+      },
+      "blocker": "智能体领取通道被网关/索引器问题阻塞，等待官方网关恢复后再行动",
+      "blockerEn": "Agent claim route is blocked by gateway/indexer issues; waiting for the official gateway to recover"
     },
     {
       "actionableNow": false,
@@ -180,7 +182,9 @@
           "Wait for the official TGE date, contract address and claim entry; treat unverified contracts as scams"
         ],
         "expectedReturn": "Unknown (supply, allocation and conversion rate unpublished)"
-      }
+      },
+      "blocker": "Genesis 登记已完成，等待官方公布 TGE 时间、合约地址与领取入口",
+      "blockerEn": "Genesis registration is done; waiting for the official TGE date, contract address and claim entry"
     },
     {
       "actionableNow": false,
@@ -225,7 +229,9 @@
           "Only install after re-verification (installation and wallet/X binding are user actions)"
         ],
         "expectedReturn": "Unknown (Fragments conversion rate unpublished)"
-      }
+      },
+      "blocker": "资格细节尚未复核完成（家庭网络 72 小时等门槛），复核前不推荐安装",
+      "blockerEn": "Eligibility not fully re-verified yet (72-hour home-network bar etc.); not recommended until re-verification passes"
     },
     {
       "actionableNow": false,
@@ -258,7 +264,9 @@
           "Work through docs/verification-checklist.md against official sources"
         ],
         "expectedReturn": "Unknown"
-      }
+      },
+      "blocker": "官方激励条款尚未核验完成，未打分、不推荐",
+      "blockerEn": "Official incentive terms not yet verified — unscored and not recommended"
     },
     {
       "actionableNow": false,
@@ -291,7 +299,9 @@
           "Work through docs/verification-checklist.md against official sources"
         ],
         "expectedReturn": "Unknown"
-      }
+      },
+      "blocker": "官方激励条款尚未核验完成，未打分、不推荐",
+      "blockerEn": "Official incentive terms not yet verified — unscored and not recommended"
     },
     {
       "actionableNow": false,
@@ -324,7 +334,9 @@
           "Work through docs/verification-checklist.md against official sources"
         ],
         "expectedReturn": "Unknown"
-      }
+      },
+      "blocker": "官方激励条款尚未核验完成，未打分、不推荐",
+      "blockerEn": "Official incentive terms not yet verified — unscored and not recommended"
     },
     {
       "actionableNow": false,
@@ -357,7 +369,9 @@
           "Holders: wait for official redemption guidance; beware fake redemption sites"
         ],
         "expectedReturn": "—"
-      }
+      },
+      "blocker": "项目已日落下线，无自助赎回通道，不再构成可参与机会",
+      "blockerEn": "Project has sunset with no self-serve redemption; no longer a participable opportunity"
     }
   ]
 }

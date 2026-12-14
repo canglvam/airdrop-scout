@@ -2,6 +2,9 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.4.2 — 2026-12-14 (Elyon verified by full completion)
+- Elyon Season 1 upgraded from "official-source scored" to "verified by execution": all 9 tasks completed on 2026-12-14 for 440 pts (on-chain steps independently checked), daily loop documented at 115 pts/day. Card now states the verified point breakdown and that snapshot/conversion remain unpublished ahead of the 2026-12-17 TGE.
+
 ## v0.4.1 — 2026-12-14 (FLOP entry verified live)
 - FLOP moved from "waiting / not yet" to "live — joinable now": the via-offer entry route was executed end-to-end on 2026-12-14 (0.5 FLOP escrow channel to miner m16, settled paid inference via cooperative close, +10 FLOP faucet refill, first voucher accruing). Card now documents the working route, the ≥0.6 FLOP escrow recommendation and the cooperative-close requirement instead of a blocker.
 

@@ -61,7 +61,7 @@
       "waiting": "已核验，等待开启或恢复"
     },
     "updatedAt": "2026-12-14",
-    "version": "0.4.1-flop-entered",
+    "version": "0.4.2-elyon-verified",
     "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
     "statusesEn": {
       "live": "Live — join now",
@@ -141,13 +141,12 @@
       "window": "Season 1 进行中；官方计划 TGE 2026-12-17，快照日未公布——一次性任务建议 TGE 前做完",
       "eligibility": "EVM 空钱包连任务页签登录消息；全程只在测试网 55452774（主网 55452773 无公众委托，任何主网质押/预售说法都是错的）。社交任务可跳过，只做链上部分。",
       "steps": [
-        "新建专用空钱包，添加 Elyon Testnet（RPC https://testnet.elyon.network/rpc，Chain ID 55452774，符号 ELN）",
-        "在官方任务页连钱包并签登录消息（核对网络 55452774）",
-        "水龙头领 25 测试 ELN → Claim ELN → 转 1 ELN 共 3 次 → Delegate 恰好 10 ELN → Mint 徽章",
-        "每日循环：Claim + 转账 ×3（约 65 分/天）；弹窗出现助记词/主网/买币字样立刻停"
+        "用新空钱包在 Elyon Testnet 上完成 9 项任务：连钱包、领水、3 笔转账、委托 10 ELN、铸徽章、发推文、评论、绑 X、绑 Telegram（一次性约 440 分）",
+        "每日循环：领水 + 转账 + 推文 + 评论 = 115 分/天，跑到 TGE 前",
+        "TGE 2026-12-17 前留意官方快照与领取公告；兑换比例未公布前不要预估收益"
       ],
       "expectedReturn": "未知（无转换率；条款明说积分无保证价值、可能 quadratic 加权）",
-      "verificationNote": "2026-12-14 官方复核（airdrop.elyon.network + 官方任务 feed + 白皮书 v2.0）：Season 1 仍 Live，积分表如上；80M ELN（8%）池官方证实；TGE 计划 2026-12-17；截止/快照未公布（feed 的 endsAt 为已过去的 2026-10-17，与 Live 自相矛盾）。测试网 chain 55452774 实测存活。",
+      "verificationNote": "2026-12-14 全流程实测完成：9/9 任务全绿、440 分（连钱包 50 + 领水 20 + 转账 45 + 委托 150 + 徽章 75 + 推文 30 + 评论 20 + 绑 X 25 + 绑 Telegram 25），链上交易已独立核验。每日循环 115 分/天（领水 20 + 转账 45 + 推文 30 + 评论 20）。官方 TGE 2026-12-17，快照时间与兑换比例仍未公布。",
       "scores": {
         "verification": 18,
         "cost": 15,
@@ -182,10 +181,9 @@
         "window": "Season 1 live; planned TGE 2026-12-17, snapshot unpublished — finish one-time tasks before TGE",
         "eligibility": "Connect a fresh EVM wallet and sign the login message; stay on testnet 55452774 only (mainnet 55452773 has no public delegation — any mainnet staking/presale pitch is wrong). Social tasks can be skipped; on-chain route suffices.",
         "steps": [
-          "Create a dedicated empty wallet; add Elyon Testnet (RPC https://testnet.elyon.network/rpc, Chain ID 55452774, symbol ELN)",
-          "Connect on the official campaign page and sign the login message (verify network 55452774)",
-          "Faucet 25 test ELN → Claim ELN → transfer 1 ELN three times → Delegate exactly 10 ELN → Mint the badge",
-          "Daily loop: Claim + 3 transfers (~65 pts/day); stop immediately if a prompt asks for a seed phrase, switches to mainnet, or mentions buying"
+          "Complete all 9 tasks on Elyon Testnet with a fresh empty wallet: connect, faucet claim, 3 transfers, delegate 10 ELN, mint badge, tweet, comment, link X, link Telegram (~440 pts one-time)",
+          "Daily loop: claim + transfers + tweet + comment = 115 pts/day until TGE",
+          "Watch official snapshot/claim announcements before the 2026-12-17 TGE; do not estimate returns until a conversion rate is published"
         ],
         "expectedReturn": "Unknown (no conversion rate; terms state points carry no guaranteed value and may be quadratic-weighted)"
       }

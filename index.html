@@ -197,7 +197,7 @@ document.getElementById("statusSel").addEventListener("change",render);
 document.getElementById("sortSel").addEventListener("change",render);
 document.getElementById("copyBtn").addEventListener("click",copyChecklist);
 document.getElementById("langBtn").addEventListener("click",()=>{ LANG = LANG==="en" ? "zh" : "en"; renderAll(); });
-fetch("data/opportunities.json").then(r=>{if(!r.ok)throw new Error("no json");return r.json();}).then(j=>{DB=j;renderAll();}).catch(()=>{renderAll();});
+fetch("data/opportunities.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error("no json");return r.json();}).then(j=>{DB=j;renderAll();}).catch(()=>{renderAll();});
 </script>
 </body>
 </html>

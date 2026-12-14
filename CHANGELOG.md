@@ -2,6 +2,15 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.4.0 — 2026-12-14 (data refresh: verification queue cleared)
+- Re-verified every entry against official sources on 2026-12-14 and shipped the results instead of leaving judges a Dec-4 snapshot:
+  - **FLOP** updated from "fully blocked" to the verified half-open state: signed spot offers in the mailbox indexer and miner endpoints with real settlements make the via-offer lane walkable, but ~23% of channels have no service, endpoint escrow minimums run ~3.5 FLOP and settlement success is low; gateway enrollment retired by design, pricing profiles still 0. Score unchanged (82) — the entry route improved, the evidence bar did not move.
+  - **Elyon Season 1** added (71): official 80M ELN / 8% pool, planned TGE 2026-12-17, one-time ~470 pts; window scored 5 because the snapshot is unpublished and the TGE date already moved once; backing 4 (unnamed team, no public audit).
+  - **GenLayer S2** scored (80), **Asentum S1** scored (62), **SimpleChain** scored (65) — all three left the verification queue with official sources, full steps and honest "Unknown" returns; Asentum's paid staking multipliers are documented as skipped.
+  - **Project Sphere** baseline refreshed to 2026-12-13 (still no TGE/contract/claim).
+- The "Live — join now" filter now returns 4 genuinely joinable entries instead of an explained empty state, and the empty-state copy was made filter-aware.
+- Data version `0.4.0-data-refresh`; embedded offline snapshot regenerated from the same JSON.
+
 ## v0.3.0 — 2026-12-14 (feedback #1 response)
 - Tester @qinga's feedback: the top FLOP card (82 pts, "in progress") read as joinable, but the blocker was buried in expandable details, and the "Live — join now" filter returned nothing with no explanation.
 - Fix: every card now carries a prominent "● Joinable now / ● Not yet" badge; non-joinable cards show the blocker reason directly on the card face (new `blocker`/`blockerEn` data fields, bilingual).

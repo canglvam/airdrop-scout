@@ -21,7 +21,7 @@
 ## 当前状态（v0.2 双语版，2026-12-13）
 
 - 单页 Web 应用（`index.html`，零依赖、零密钥、不调用付费 API），数据在 `data/opportunities.json`，页面优先读取 JSON、离线时回退到内嵌快照。EN/ZH 双语界面可切换（按浏览器语言自动选择），面向国际参赛者/评委与中文用户社群。版本轨迹见 `CHANGELOG.md`。
-- 已收录 7 条：2 条已核验打分（FLOP 激励测试网 82 分、Project Sphere Genesis 65 分，均处于「等待开启/恢复」状态并写明阻塞原因）、1 条待复核（Teneo）、3 条核验队列（GenLayer S2 / Asentum S1 / SimpleChain，未打分）、1 条已结束示例（SHLD.fun，演示滤掉逻辑）。
+- 已收录 8 条（2026-12-14 全量复核）：6 条已核验打分——FLOP 82（入口半开、等待谨慎试单）、GenLayer S2 80、Elyon S1 71、Project Sphere 65、SimpleChain 65、Asentum S1 62，其中 4 条现在可加入；1 条待复核（Teneo）；1 条已结束示例（SHLD.fun，演示滤掉逻辑）。核验队列已清空。
 - 核验流程见 `docs/verification-checklist.md`；赛期推进计划见 `docs/submission-plan.md`。
 
 ## 赛期计划（2026-12-13 → 12-20）

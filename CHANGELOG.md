@@ -2,6 +2,9 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.5.0 — 2026-12-15 (feedback #2: start-here path, deadlines, score guide)
+- Responding to tester @victoria-2: the scoring rubric was dense before the list, and a score like 70/100 didn't map to a next action. Changes: (1) rubric collapsed into an expandable section so the list comes first; (2) a "Start here — do these first" box ranks the top 3 joinable entries with deadline and first step; (3) every card now shows a deadline chip and a score→action verdict chip (80+ Act now · 65–79 Worth doing · 50–64 Watch · under 50 Skip), with a one-line guide explaining how to read scores.
+
 ## v0.4.2 — 2026-12-14 (Elyon verified by full completion)
 - Elyon Season 1 upgraded from "official-source scored" to "verified by execution": all 9 tasks completed on 2026-12-14 for 440 pts (on-chain steps independently checked), daily loop documented at 115 pts/day. Card now states the verified point breakdown and that snapshot/conversion remain unpublished ahead of the 2026-12-17 TGE.
 

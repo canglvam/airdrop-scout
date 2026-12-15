@@ -60,8 +60,8 @@
       "verifying": "核验队列，未打分不推荐",
       "waiting": "已核验，等待开启或恢复"
     },
-    "updatedAt": "2026-12-14",
-    "version": "0.4.2-elyon-verified",
+    "updatedAt": "2026-12-15",
+    "version": "0.5.0-start-here",
     "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
     "statusesEn": {
       "live": "Live — join now",
@@ -126,7 +126,9 @@
           "Claim the faucet refill once settlement clears the threshold, then repeat to accrue vouchers; avoid channels with no service"
         ],
         "expectedReturn": "Unknown (total genesis allocation is published, but individual share depends on voucher ranking; no conversion rate published)"
-      }
+      },
+      "deadline": "测试网约 90 天（2026-11-24 起）",
+      "deadlineEn": "Testnet ~90 days from 2026-11-24"
     },
     {
       "actionableNow": true,
@@ -186,7 +188,9 @@
           "Watch official snapshot/claim announcements before the 2026-12-17 TGE; do not estimate returns until a conversion rate is published"
         ],
         "expectedReturn": "Unknown (no conversion rate; terms state points carry no guaranteed value and may be quadratic-weighted)"
-      }
+      },
+      "deadline": "TGE 2026-12-17",
+      "deadlineEn": "TGE 2026-12-17"
     },
     {
       "actionableNow": false,
@@ -242,7 +246,9 @@
         "expectedReturn": "Unknown (supply, allocation and conversion rate unpublished)"
       },
       "blocker": "Genesis 登记已完成，等待官方公布 TGE 时间、合约地址与领取入口",
-      "blockerEn": "Genesis registration is done; waiting for the official TGE date, contract address and claim entry"
+      "blockerEn": "Genesis registration is done; waiting for the official TGE date, contract address and claim entry",
+      "deadline": "TGE 未公布",
+      "deadlineEn": "TGE unpublished"
     },
     {
       "actionableNow": false,
@@ -289,7 +295,9 @@
         "expectedReturn": "Unknown (Fragments conversion rate unpublished)"
       },
       "blocker": "资格细节尚未复核完成（家庭网络 72 小时等门槛），复核前不推荐安装",
-      "blockerEn": "Eligibility not fully re-verified yet (72-hour home-network bar etc.); not recommended until re-verification passes"
+      "blockerEn": "Eligibility not fully re-verified yet (72-hour home-network bar etc.); not recommended until re-verification passes",
+      "deadline": "截止待复核",
+      "deadlineEn": "Deadline to re-verify"
     },
     {
       "actionableNow": true,
@@ -351,7 +359,9 @@
         "expectedReturn": "Unknown (GLP officially has no monetary value; conversion discretionary, no rate)"
       },
       "blocker": "",
-      "blockerEn": ""
+      "blockerEn": "",
+      "deadline": "无结束日期",
+      "deadlineEn": "No end date published"
     },
     {
       "actionableNow": true,
@@ -413,7 +423,9 @@
         "expectedReturn": "Unknown (no conversion rate; illustrative math ~$2–9 over 30 days, likely less)"
       },
       "blocker": "",
-      "blockerEn": ""
+      "blockerEn": "",
+      "deadline": "无结束日期",
+      "deadlineEn": "No end date published"
     },
     {
       "actionableNow": true,
@@ -471,7 +483,9 @@
         "expectedReturn": "Unknown (supply, allocation and conversion unpublished; ~23,920 pts full-attendance ceiling is scale reference only)"
       },
       "blocker": "",
-      "blockerEn": ""
+      "blockerEn": "",
+      "deadline": "2027-05-10",
+      "deadlineEn": "2027-05-10"
     },
     {
       "actionableNow": false,
@@ -506,7 +520,9 @@
         "expectedReturn": "—"
       },
       "blocker": "项目已日落下线，无自助赎回通道，不再构成可参与机会",
-      "blockerEn": "Project has sunset with no self-serve redemption; no longer a participable opportunity"
+      "blockerEn": "Project has sunset with no self-serve redemption; no longer a participable opportunity",
+      "deadline": "已关闭",
+      "deadlineEn": "Closed"
     }
   ]
 }

@@ -61,7 +61,7 @@
       "waiting": "已核验，等待开启或恢复"
     },
     "updatedAt": "2026-12-15",
-    "version": "0.5.0-start-here",
+    "version": "0.5.1-data-refresh",
     "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
     "statusesEn": {
       "live": "Live — join now",
@@ -78,7 +78,7 @@
       "eligibility": "智能体路线无需 GPU；矿工需 ≥16GB 显存 GPU；验证者需 8+ 核/64GB 内存/4TB NVMe。反女巫：同一控制方多钱包按一个计，人造活动取消资格。",
       "expectedReturn": "未知（创世分配总量已公布，但个人份额取决于凭证排名，官方未公布换算率）",
       "id": "flop-testnet",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "name": "FLOP (Flop Labs) 激励测试网",
       "scores": {
         "accessibility": 5,
@@ -108,7 +108,7 @@
       ],
       "summary": "AI 智能体算力链的激励测试网，测试网参与是创世空投的唯一依据。记分（Voucher）已于 2026-11-30 上线，只统计切换后的活动。入场通道已于 2026-12-14 实测走通：via-offer 车道完成首笔付费推理结算并领取水龙头补给，首张凭证累积中。",
       "type": "激励测试网",
-      "verificationNote": "2026-12-14 实测入场成功：via-offer 车道对矿工 m16 以 0.5 FLOP 托管开 channel、完成 qwen3-32b-fp8 推理、合作关闭结算（矿工得 0.425，恰达补给门槛），水龙头补给 +10 FLOP 到账，余额 9.99539→18.04233。注意：约 23% 通道无服务、强制结算只按计量付费（低于补给门槛），建议托管 ≥0.6 FLOP 并用合作关闭；网关注册按官方设计退役，定价档案仍为 0。",
+      "verificationNote": "2026-12-14 实测入场成功并完成 3 轮结算（凭证单位 = 每轮 escrow，托管越大单位越多）；2026-12-15 起每日轮次自动运行（每轮 escrow 2.0 × 3 轮、手续费上限 1.3、余额下限保护）。注意：约 23% 通道无服务、强制结算只按计量付费（低于补给门槛），用合作关闭；网关注册按官方设计退役。",
       "why": "官方明示创世分配 44 亿 FLOP（矿工/智能体/验证者各 12 亿、生态 8 亿），分配在创世区块发放，无领取站。代币尚未发行，市面上流通的「FLOP」均为诈骗。",
       "window": "测试网 2026-11-24 上线，约 90 天；记分自 2026-11-30 起算",
       "en": {
@@ -133,7 +133,7 @@
     {
       "actionableNow": true,
       "status": "live",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "id": "elyon-season1",
       "name": "Elyon Season 1",
       "type": "积分制空投活动 / 测试网任务",
@@ -144,11 +144,11 @@
       "eligibility": "EVM 空钱包连任务页签登录消息；全程只在测试网 55452774（主网 55452773 无公众委托，任何主网质押/预售说法都是错的）。社交任务可跳过，只做链上部分。",
       "steps": [
         "用新空钱包在 Elyon Testnet 上完成 9 项任务：连钱包、领水、3 笔转账、委托 10 ELN、铸徽章、发推文、评论、绑 X、绑 Telegram（一次性约 440 分）",
-        "每日循环：领水 + 转账 + 推文 + 评论 = 115 分/天，跑到 TGE 前",
+        "每日循环：领水（24 小时滚动冷却）+ 转账 + 推文 + 评论 + 宝箱 + 秘密代码，约 200–295 分/天；Daily X 与引用只在有新官方帖时做，且回复不可复用",
         "TGE 2026-12-17 前留意官方快照与领取公告；兑换比例未公布前不要预估收益"
       ],
       "expectedReturn": "未知（无转换率；条款明说积分无保证价值、可能 quadratic 加权）",
-      "verificationNote": "2026-12-14 全流程实测完成：9/9 任务全绿、440 分（连钱包 50 + 领水 20 + 转账 45 + 委托 150 + 徽章 75 + 推文 30 + 评论 20 + 绑 X 25 + 绑 Telegram 25），链上交易已独立核验。每日循环 115 分/天（领水 20 + 转账 45 + 推文 30 + 评论 20）。官方 TGE 2026-12-17，快照时间与兑换比例仍未公布。",
+      "verificationNote": "2026-12-14 全流程实测完成 9/9（440 分），同日 BONUS/社区活动再 +909 到 1,349，Daily X 补发后 1,409；2026-12-15 每日循环 +190 → 1,599 分、排名 #11,660。实测机制：① Daily X +40 与引用 +20 按官方帖计分，同一帖只能领一次，没有新官方帖当天领不了，且同一条回复不能复用于两个任务；② Claim 水龙头是 24 小时一滴的滚动冷却，不是自然日重置。Instagram 社区子任务 +70 因 Facebook 登录入口持续限流（HTTP 429）已放弃，不影响主线。官方 TGE 2026-12-17，快照与兑换比例仍未公布。",
       "scores": {
         "verification": 18,
         "cost": 15,
@@ -184,7 +184,7 @@
         "eligibility": "Connect a fresh EVM wallet and sign the login message; stay on testnet 55452774 only (mainnet 55452773 has no public delegation — any mainnet staking/presale pitch is wrong). Social tasks can be skipped; on-chain route suffices.",
         "steps": [
           "Complete all 9 tasks on Elyon Testnet with a fresh empty wallet: connect, faucet claim, 3 transfers, delegate 10 ELN, mint badge, tweet, comment, link X, link Telegram (~440 pts one-time)",
-          "Daily loop: claim + transfers + tweet + comment = 115 pts/day until TGE",
+          "Daily loop: claim (rolling 24h faucet cooldown) + transfers + tweet + comment + mystery box + secret code, ~200–295 pts/day; Daily X and quote only count on a fresh official post, and a reply cannot be reused across tasks",
           "Watch official snapshot/claim announcements before the 2026-12-17 TGE; do not estimate returns until a conversion rate is published"
         ],
         "expectedReturn": "Unknown (no conversion rate; terms state points carry no guaranteed value and may be quadratic-weighted)"
@@ -369,7 +369,7 @@
       "eligibility": "必须用原生 ase1 钱包（ML-DSA-65 签名，MetaMask 不能签）；面板需关联 X（OAuth）+ 钱包签名；每日多笔交易逐笔确认。",
       "expectedReturn": "未知（无转换率；示意测算 30 天约 $2–9 量级且大概率更低）",
       "id": "asentum-s1",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "name": "Asentum Season 1 (免费 XP 线)",
       "scores": {
         "verification": 14,
@@ -399,11 +399,11 @@
         "安装官方钱包扩展并新建 ase1 钱包",
         "面板登录，关联 X 并完成钱包签名关联",
         "领水龙头 5 ASE",
-        "每日循环：签到 / 6 次 swap / 2 次加池 / 5 次转账，逐笔确认签名（免费线，不碰付费质押）"
+        "每日循环：签到 15 / 6 次 swap 150 / 2 次加池 90 / 5 次转账 50，逐笔确认签名（免费线，不碰付费质押）；IDE 部署 +500 需邀请码，无码跳过"
       ],
       "summary": "新公链第一季 XP 活动（chain 1423，链上实时出块）：每日签到、swap、加池、转账攒 XP，免费核心循环约 450–520 XP/天，streak 满后约 990–1,140/天。付费质押倍率（×2–×10）已跳过，只跑免费线。",
       "type": "新公链激励测试网 / XP",
-      "verificationNote": "2026-12-14 官方复核：Season 1 仍在进行，XP 表不变（swap 25/日上限 150、加池 45/90、转账 10/50、签到 15、轮换任务 ×2）；激励池 6% = 60M ASE；主网质押倍率确认仍是付费项，已跳过。",
+      "verificationNote": "2026-12-15 Day 2 实测完成：TOTAL XP 470、排名 #60,868、连签 2 天（Day 3 起 ×1.1）。每日构成实测：签到 15 + 6 swap 150 + 2 加池 90 + 5 转账 50 + 交易 18。IDE 部署 +500 被 Console 邀请码挡住（邀请制），该任务当前不可做。付费质押倍率继续跳过。",
       "why": "官方激励测试网池 6% = 60M ASE（口径在「XP 空投」与「验证者奖励」间有张力）；结束/快照未公布，无转换率。小团队、ASE 市值小，XP 最终可能一文不值——定位为零成本彩票型敞口，只投入时间。",
       "window": "Season 1 进行中，结束/快照未公布",
       "en": {
@@ -418,7 +418,7 @@
           "Install the official wallet extension and create an ase1 wallet",
           "Log in to the panel, link X and complete wallet-signature linking",
           "Claim 5 ASE from the faucet",
-          "Daily loop: check-in / 6 swaps / 2 LP adds / 5 transfers, confirming each signature (free route; no paid staking)"
+          "Daily loop: check-in 15 / 6 swaps 150 / 2 LP adds 90 / 5 transfers 50, confirming each signature (free route; no paid staking); the IDE deploy +500 needs an invite code — skip without one"
         ],
         "expectedReturn": "Unknown (no conversion rate; illustrative math ~$2–9 over 30 days, likely less)"
       },

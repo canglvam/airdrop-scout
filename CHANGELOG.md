@@ -2,6 +2,11 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.5.1 — 2026-12-15 (data refresh: day-2 verified results)
+- Elyon updated to 1,599 PTS / rank #11,660 after the Dec 15 daily loop; card now documents two measured mechanics — Daily X/quote credit once per official post (no new post, no credit; replies cannot be reused across tasks) and the faucet's rolling 24h cooldown — and notes the Instagram +70 subtask was abandoned after persistent login rate-limiting.
+- Asentum updated to Day 2 verified state: 470 XP, rank #60,868, 2-day streak (×1.1 from Day 3), measured daily composition; IDE deploy +500 flagged invite-gated and currently not doable.
+- FLOP: daily rounds now running (escrow 2.0 × 3 rounds/day, fee cap 1.3); voucher units equal escrow per round.
+
 ## v0.5.0 — 2026-12-15 (feedback #2: start-here path, deadlines, score guide)
 - Responding to tester @victoria-2: the scoring rubric was dense before the list, and a score like 70/100 didn't map to a next action. Changes: (1) rubric collapsed into an expandable section so the list comes first; (2) a "Start here — do these first" box ranks the top 3 joinable entries with deadline and first step; (3) every card now shows a deadline chip and a score→action verdict chip (80+ Act now · 65–79 Worth doing · 50–64 Watch · under 50 Skip), with a one-line guide explaining how to read scores.
 

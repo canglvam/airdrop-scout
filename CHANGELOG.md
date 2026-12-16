@@ -2,6 +2,12 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.5.3 — 2026-12-16 evening (pre-invite accuracy patch)
+- Elyon final close corrected to the evening result: 1,855 PTS / rank #11,101 (Claim +20 landed 19:33 JST and a same-day secret-code task EXPLORER +20, codes 11/11; day gain +156). TGE Dec 17 unlocks to the reserve wallet only; snapshot/conversion/claim entry still unpublished; next Claim would open Dec 17 19:33 JST if scoring continues past TGE.
+- GenLayer card brought current after the GEN TGE: claim is open but one-time only (claiming now takes the unlocked 20% and forfeits 80%; unclaimed balances auto-enter Pre-Mainnet Staking). Season 1 eligibility live-checked read-only on 2026-12-16 — the Season 2 Builder wallet is NOT ELIGIBLE, recorded plainly: Season 2 completion does not grant Season 1 eligibility. Both contract submissions still PENDING; BP 50 converts Dec 20.
+- FLOP Dec 16 outcome recorded: 3/3 settled of 5 opened (2 failures, escrows refunded), vouchers 7.7, balance 5.3797; rounds cut to 2/day from Dec 17 after two net-down days. Fee accounting corrected: actual open fees 1.110–1.160, the 1.3 guardrail was never breached (an earlier 1.41–1.46 figure double-counted a split already inside escrow).
+- SimpleChain Day 3 totals added (320 PTS, streak 3); Project Sphere Dec 16 recheck recorded with its X-read limitation stated (official X direct read blocked by HTTP 403, window not directly verified).
+
 ## v0.5.2 — 2026-12-16 (data refresh: closing-day verified results)
 - Elyon updated to its verified close: final round 2026-12-16 landed at 1,815 PTS / rank #11,134 (Claim +20 due tonight, expected 1,835). Card now documents the verified money path — 80M ELN pool, TGE unlocks 12% (9.6M) to the project reserve wallet first, user distribution unpublished — plus the custody check (838.4M ELN in 7 immutable lockups) and a wallet-separation practice note from live execution (points wallet ≠ receiving wallet, verified by a 0.1 ELN test transfer). Window rewritten as last-call with the snapshot caveat stated plainly.
 - Asentum corrected by execution: the IDE deploy +500 previously flagged invite-gated was completed 2026-12-16 via direct IDE deploy with no Console invite (+550 credited at ×1.1; Day 3 XP 1,745.7, rank #38,034). Effort score 4→5 for the now-accessible one-time bonus; ASocial posting route and rotating panel-quest scoring documented.

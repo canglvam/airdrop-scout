@@ -2,6 +2,12 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.5.2 — 2026-12-16 (data refresh: closing-day verified results)
+- Elyon updated to its verified close: final round 2026-12-16 landed at 1,815 PTS / rank #11,134 (Claim +20 due tonight, expected 1,835). Card now documents the verified money path — 80M ELN pool, TGE unlocks 12% (9.6M) to the project reserve wallet first, user distribution unpublished — plus the custody check (838.4M ELN in 7 immutable lockups) and a wallet-separation practice note from live execution (points wallet ≠ receiving wallet, verified by a 0.1 ELN test transfer). Window rewritten as last-call with the snapshot caveat stated plainly.
+- Asentum corrected by execution: the IDE deploy +500 previously flagged invite-gated was completed 2026-12-16 via direct IDE deploy with no Console invite (+550 credited at ×1.1; Day 3 XP 1,745.7, rank #38,034). Effort score 4→5 for the now-accessible one-time bonus; ASocial posting route and rotating panel-quest scoring documented.
+- FLOP failure day recorded honestly: 2026-12-15 daily run settled 0/3 (miner 503s + RPC disconnect; escrows refunded, ~2.8 FLOP fees burned; faucet down all day, recovered 2026-12-16). Card now warns that automation ≠ stable settlement.
+- GenLayer: two Intelligent Contracts submitted 2026-12-14, both PENDING review; milestone gating (Steward-approved project + 14-day wait) documented. SimpleChain: Day-3 streak +50 verified 2026-12-16.
+
 ## v0.5.1 — 2026-12-15 (data refresh: day-2 verified results)
 - Elyon updated to 1,599 PTS / rank #11,660 after the Dec 15 daily loop; card now documents two measured mechanics — Daily X/quote credit once per official post (no new post, no credit; replies cannot be reused across tasks) and the faucet's rolling 24h cooldown — and notes the Instagram +70 subtask was abandoned after persistent login rate-limiting.
 - Asentum updated to Day 2 verified state: 470 XP, rank #60,868, 2-day streak (×1.1 from Day 3), measured daily composition; IDE deploy +500 flagged invite-gated and currently not doable.

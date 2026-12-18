@@ -2,6 +2,9 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.5.7 — 2026-12-18 night (Elyon Dec 18 round completed)
+- Elyon's Dec 18 round completed in the evening: 2,070 → 2,290 PTS, rank #10,531 (+220: transfers +45, Claim +20, box +85, tweet +30, comment +20, secret code CONNECTWALLET +20, codes 13/13; Daily X showed "coming soon" all day, so reply B and quote were skipped by rule). Snapshot, conversion and claim announcements remain unpublished; next Claim opens after 21:13 Beijing on Dec 19.
+
 ## v0.5.6 — 2026-12-18 evening (GenLayer approval verification)
 - Signed-in check on Dec 18 evening verified both PageFactCheck Intelligent Contract submissions APPROVED at 50 pts each (approved Dec 16; Steward reply: "Your Intelligent Contract is accepted. Thank you for contributing."). The BP 50→150 / contributions 3→5 change is exactly the two approvals; the public profile lagged ~2 days. Card updated from "per-submission outcomes not publicly attributable" to the verified approvals, with the profile's unnamed remainder (25 pts / 2 items) still stated as unnamed. BP converts to GP on 2026-12-20 23:59 UTC.
 

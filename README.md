@@ -18,10 +18,10 @@
 - **诚实标注**：官方未公布换算率时，预期收益写「未知」，不编造数字；被滤掉的条目公开滤掉原因。
 - **一键行动清单**：把已核验机会导出为 Markdown 待办清单，直接照着做。
 
-## 当前状态（v0.5.4，2026-12-17）
+## 当前状态（v0.5.5，2026-12-18）
 
 - 单页 Web 应用（`index.html`，零依赖、零密钥、不调用付费 API），数据在 `data/opportunities.json`，页面优先读取 JSON、离线时回退到内嵌快照。EN/ZH 双语界面可切换（按浏览器语言自动选择），面向国际参赛者/评委与中文用户社群。版本轨迹见 `CHANGELOG.md`。
-- 已收录 8 条（2026-12-16 实测复核）：7 条已核验打分——FLOP 82、GenLayer S2 80、Elyon S1 71、Project Sphere 65、SimpleChain 65、Asentum S1 63、Teneo 55，其中 5 条现在可加入（FLOP / GenLayer / Elyon / Asentum / SimpleChain）；1 条已结束示例（SHLD.fun，演示滤掉逻辑）。多条已用真实执行验证：FLOP 经 via-offer 入口实测结算、Elyon 9/9 任务完成并最终收官（1,855 分、排名 #11,101）、Asentum IDE 直连部署实测成功（+550 入账）。
+- 已收录 8 条（2026-12-18 实测复核）：7 条已核验打分——FLOP 82、GenLayer S2 80、Elyon S1 71、Project Sphere 65、SimpleChain 65、Asentum S1 63、Teneo 55，其中 5 条现在可加入（FLOP / GenLayer / Elyon / Asentum / SimpleChain）；1 条已结束示例（SHLD.fun，演示滤掉逻辑）。多条已用真实执行验证：FLOP 经 via-offer 入口实测结算并核实凭证改制（按 Gn 计、escrow 不再计凭证，失败日与零花费实验均如实记录）、Elyon 9/9 任务完成且 TGE 日收官 2,070 分 / #10,776（快照/领取仍未公布）、Asentum Day 5 XP 2,926.07 / #29,974 且 Social ×1.1 已激活、GenLayer PageFactCheck 真实钱包全流程实测通过（BP 150）、SimpleChain 连签 5 天约 500 分。
 - 界面含「Start here」优先清单、每卡截止徽章（含剩余天数）与分数→行动判定徽章、可折叠评分规则、按截止日排序与按所需钱包筛选（均来自参赛者反馈迭代，见 CHANGELOG v0.3.0 / v0.5.0 / v0.5.4）。
 - 核验流程见 `docs/verification-checklist.md`；赛期推进计划见 `docs/submission-plan.md`。
 

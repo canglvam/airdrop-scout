@@ -1,568 +1,568 @@
 {
- "meta": {
-  "methodology": "只认官方源。聚合站/达人帖线索一律进入核验队列，不打分、不推荐。预期收益在官方未公布换算率时一律写「未知」，不编造。",
-  "name": "Airdrop Scout",
-  "rubric": {
-   "accessibility": {
-    "hint": "浏览器可完成、无 KYC=10；需 KYC/地区受限/专用设备=3",
-    "label": "普通人可操作性",
-    "max": 10,
-    "labelEn": "Accessibility",
-    "hintEn": "Browser-only, no KYC = 10; KYC/region/device gated = 3"
-   },
-   "allocation": {
-    "hint": "总量与分配比例已公布=15；只说「有奖励」=5",
-    "label": "分配清晰度",
-    "max": 15,
-    "labelEn": "Allocation clarity",
-    "hintEn": "Supply and allocation % published = 15; vague 'rewards' = 5"
-   },
-   "backing": {
-    "hint": "团队与融资可查证=15；匿名且无融资信息=4",
-    "label": "团队与融资",
-    "max": 15,
-    "labelEn": "Team & funding",
-    "hintEn": "Team and funding verifiable = 15; anonymous, no funding info = 4"
-   },
-   "cost": {
-    "hint": "免费/测试网=15；少量 gas=10；需付费/买节点=3",
-    "label": "参与成本",
-    "max": 15,
-    "labelEn": "Participation cost",
-    "hintEn": "Free/testnet = 15; small gas = 10; paid/node purchase = 3"
-   },
-   "effort": {
-    "hint": "每天几分钟=10；需重型基础设施=2",
-    "label": "投入产出",
-    "max": 10,
-    "labelEn": "Effort vs reward",
-    "hintEn": "Minutes a day = 10; heavy infrastructure = 2"
-   },
-   "verification": {
-    "hint": "官方明示积分/空投计划且可查证=20；只有聚合站线索=0 并排除",
-    "label": "官方核验",
-    "max": 20,
-    "labelEn": "Official verification",
-    "hintEn": "Officially stated points/airdrop program, verifiable = 20; aggregator-only = 0 and excluded"
-   },
-   "window": {
-    "hint": "刚开启且余量充足=15；不足 7 天=5；已关闭=0 并归档",
-    "label": "窗口新鲜度",
-    "max": 15,
-    "labelEn": "Window freshness",
-    "hintEn": "Just opened with ample runway = 15; under 7 days left = 5; closed = 0 and archived"
-   }
-  },
-  "statuses": {
-   "ended": "已结束/已下线",
-   "excluded": "已滤掉（附原因）",
-   "live": "进行中，可立即参与",
-   "verifying": "核验队列，未打分不推荐",
-   "waiting": "已核验，等待开启或恢复"
-  },
-  "updatedAt": "2026-12-18",
-  "version": "0.5.7-elyon-dec18-close",
-  "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
-  "statusesEn": {
-   "live": "Live — join now",
-   "waiting": "Verified — waiting to open/recover",
-   "verifying": "In verification queue — unscored",
-   "excluded": "Filtered out (reason shown)",
-   "ended": "Ended / sunset"
-  }
- },
- "opportunities": [
-  {
-   "actionableNow": true,
-   "cost": "免费（测试网代币由水龙头发放；智能体路线只需 DID 密钥 + 领取 + 付费推理结算）",
-   "eligibility": "智能体路线无需 GPU；矿工需 ≥16GB 显存 GPU；验证者需 8+ 核/64GB 内存/4TB NVMe。反女巫：同一控制方多钱包按一个计，人造活动取消资格。",
-   "expectedReturn": "未知（创世分配总量已公布，但个人份额取决于按 Gn 计的凭证排名，官方未公布换算率，且 2e-8 是否为最终固定价未答）",
-   "id": "flop-testnet",
-   "lastVerified": "2026-12-18",
-   "name": "FLOP (Flop Labs) 激励测试网",
-   "scores": {
-    "accessibility": 5,
-    "allocation": 13,
-    "backing": 12,
-    "cost": 15,
-    "effort": 5,
-    "verification": 20,
-    "window": 12
-   },
-   "sources": [
-    {
-     "label": "官方 X @flop_labs",
-     "url": "https://x.com/flop_labs"
+  "meta": {
+    "methodology": "只认官方源。聚合站/达人帖线索一律进入核验队列，不打分、不推荐。预期收益在官方未公布换算率时一律写「未知」，不编造。",
+    "name": "Airdrop Scout",
+    "rubric": {
+      "accessibility": {
+        "hint": "浏览器可完成、无 KYC=10；需 KYC/地区受限/专用设备=3",
+        "label": "普通人可操作性",
+        "max": 10,
+        "labelEn": "Accessibility",
+        "hintEn": "Browser-only, no KYC = 10; KYC/region/device gated = 3"
+      },
+      "allocation": {
+        "hint": "总量与分配比例已公布=15；只说「有奖励」=5",
+        "label": "分配清晰度",
+        "max": 15,
+        "labelEn": "Allocation clarity",
+        "hintEn": "Supply and allocation % published = 15; vague 'rewards' = 5"
+      },
+      "backing": {
+        "hint": "团队与融资可查证=15；匿名且无融资信息=4",
+        "label": "团队与融资",
+        "max": 15,
+        "labelEn": "Team & funding",
+        "hintEn": "Team and funding verifiable = 15; anonymous, no funding info = 4"
+      },
+      "cost": {
+        "hint": "免费/测试网=15；少量 gas=10；需付费/买节点=3",
+        "label": "参与成本",
+        "max": 15,
+        "labelEn": "Participation cost",
+        "hintEn": "Free/testnet = 15; small gas = 10; paid/node purchase = 3"
+      },
+      "effort": {
+        "hint": "每天几分钟=10；需重型基础设施=2",
+        "label": "投入产出",
+        "max": 10,
+        "labelEn": "Effort vs reward",
+        "hintEn": "Minutes a day = 10; heavy infrastructure = 2"
+      },
+      "verification": {
+        "hint": "官方明示积分/空投计划且可查证=20；只有聚合站线索=0 并排除",
+        "label": "官方核验",
+        "max": 20,
+        "labelEn": "Official verification",
+        "hintEn": "Officially stated points/airdrop program, verifiable = 20; aggregator-only = 0 and excluded"
+      },
+      "window": {
+        "hint": "刚开启且余量充足=15；不足 7 天=5；已关闭=0 并归档",
+        "label": "窗口新鲜度",
+        "max": 15,
+        "labelEn": "Window freshness",
+        "hintEn": "Just opened with ample runway = 15; under 7 days left = 5; closed = 0 and archived"
+      }
     },
-    {
-     "label": "FLOPScan 测试网浏览器",
-     "url": "https://testnet.flopscan.io"
+    "statuses": {
+      "ended": "已结束/已下线",
+      "excluded": "已滤掉（附原因）",
+      "live": "进行中，可立即参与",
+      "verifying": "核验队列，未打分不推荐",
+      "waiting": "已核验，等待开启或恢复"
+    },
+    "updatedAt": "2026-12-20",
+    "version": "0.5.8-dec20-extension-refresh",
+    "methodologyEn": "Official sources only. Aggregator/influencer leads go to the verification queue — unscored and not recommended. Expected returns are stated as Unknown until an official conversion rate exists; never fabricated.",
+    "statusesEn": {
+      "live": "Live — join now",
+      "waiting": "Verified — waiting to open/recover",
+      "verifying": "In verification queue — unscored",
+      "excluded": "Filtered out (reason shown)",
+      "ended": "Ended / sunset"
     }
-   ],
-   "status": "live",
-   "steps": [
-    "生成 sr25519 身份并妥善备份密钥",
-    "通过官方智能体领取通道领取测试 FLOP（领取后必须先消费才能再领）",
-    "用 via-offer 车道对有签名报价的矿工开 channel（escrow 0.6 即可——凭证按真实算力 Gn 计、与 escrow 大小无关），单通道多轮长推理尽量压在矿工晨间空闲窗口，以合作关闭结算",
-    "结算达门槛后领取水龙头补给，按 Gn 累积凭证；避开无服务的通道与矿工准入饱和时段"
-   ],
-   "summary": "AI 智能体算力链的激励测试网，测试网参与是创世空投的唯一依据。记分（Voucher）已于 2026-11-30 上线，只统计切换后的活动。入场通道已于 2026-12-14 实测走通：via-offer 车道完成首笔付费推理结算并领取水龙头补给。2026-12-17 结算 0/2（执行者脚本超时 1 轮、m16 傍晚准入饱和 1 轮，托管全额退回、手续费烧 3.03，领水 +12 后余额 13.35）；2026-12-18 上午结算 1/2，凭证机制已核实改制：minting 改为 aggregateGn × 2e-8，只有真实算力计凭证、escrow 大小不再计凭证——当日结算轮 15,125 Gn 只铸 0.0003025 units，升级前按 escrow 口径铸的 7.7 units 面临按 Gn 口径追溯重算（约 0.002；2e-8 是否为最终固定价官方未答）。路线已改大算力：escrow 0.6、单通道多轮长推理、压晨间空闲窗口。12-18 下午领水 +10，余额 19.002848、凭证显示 7.7003025、零锁定；傍晚实验 0/2 零花费（m16 会话准入 503）。",
-   "type": "激励测试网",
-   "verificationNote": "2026-12-14 实测入场成功并完成 3 轮结算（凭证单位 = 每轮 escrow）。2026-12-15 每日运行 0/3：矿工会话 503 与 RPC 断连，托管全额退回、约 2.8 FLOP 手续费损耗，水龙头全天 503。2026-12-16：领水 +10 成功，开 5 轮结算 3/3，2 轮失败（矿工傍晚 busy、RPC 断连）托管均退回，凭证 +6.0 至累计 7.7，余额 5.3797、零锁定，当日净 −4.39（失败轮双手续费为主因）。手续费复核纠正：实际开仓费 1.110–1.160，与预估一致，1.3 护栏从未被突破（早先 1.41–1.46 把托管内含的 0.3 结算分重复计了）；结算轮全成本 3.16，2 轮/天期望转正。12-16 晚水龙头 refill 池滚动 24h 已用 99.2%，12-17 须先领水再开轮次。实测教训：约 23% 通道无服务，强制结算只按计量付费（低于补给门槛），用合作关闭；自动运行不等于稳定结算，先小额验证再放大。 2026-12-17：领水 +12 到账（21 次 faucet_busy 后成功）；0/2 结算——第 1 轮被执行者自设 110 秒脚本超时截断（执行失误，轮次脚本已改后台长跑），第 2 轮 m16 session/open 17:40–18:19 JST 全程 503 busy（连续第二晚准入饱和，矿工同期仍在为他人结算）；托管 4.0 全额退回，手续费烧 3.03，余额 5.3797→13.35，凭证仍 7.7。2026-12-18 上午：结算 1/2（11:11 JST 会话秒通、合作结算，onVerified gN=15125、payable 0.0003025；另两试分别死于执行环境 WS 断连与午间准入饱和，托管均全额退回），手续费烧 2.350250，余额 13.353→9.003；凭证新增 mint 0.0003025 units。凭证改制已核实（2026-12-18）：官方 12-09 公式 voucher = min(escrow, compute × 固定价) 追溯生效，runtime 1014057（2026-12-16 15:45 UTC）起 agent minting 改为 aggregateGn × 2e-8（1 unit = 50M Gn ≈ 32B 模型 64.1 万输出 token）；escrow 不再计凭证，升级前 7.7 units 面临追溯重算至约 0.002，2e-8 是否为最终固定价官方未答（GitHub #3888/#3898）。已改大算力路线（escrow 0.6、单通道多轮长推理、11:00 JST 晨间窗口；m16 晨间空闲约 11:00–11:30，12:07 后准入饱和与傍晚同型）。12-18 下午领水 +10，余额 19.002848、凭证显示 7.7003025、零锁定，当日净 +5.649825；傍晚大算力实验 0/2 零花费（会话层 info proof 503，开仓前被拒）。校准额度实测约 241.8 万 Gn/通道（≈0.048 units），单会话实际上限待 12-19 晨间实验测定。",
-   "why": "官方明示创世分配 44 亿 FLOP（矿工/智能体/验证者各 12 亿、生态 8 亿），分配在创世区块发放，无领取站。代币尚未发行，市面上流通的「FLOP」均为诈骗。",
-   "window": "测试网 2026-11-24 上线，约 90 天；记分自 2026-11-30 起算",
-   "en": {
-    "name": "FLOP (Flop Labs) Incentivized Testnet",
-    "type": "Incentivized testnet",
-    "summary": "Incentivized testnet for an AI-agent compute chain; testnet participation is the sole basis for the genesis airdrop. Scoring (vouchers) went live 2026-11-30 and only counts post-switch activity. Entry verified live on 2026-12-14 via the via-offer lane. Dec 17 settled 0/2 (one round killed by the operator's own script timeout, one by miner m16's evening admission saturation; escrows refunded, 3.03 fees burned, balance 13.35 after a +12 refill). Dec 18 morning settled 1/2, and the voucher regime change is verified: minting is now aggregateGn × 2e-8 — only real compute earns vouchers, escrow size no longer does. That day's settled round (15,125 Gn) minted just 0.0003025 units, and the 7.7 units minted pre-upgrade at escrow value face retroactive recalculation to Gn terms (~0.002; whether 2e-8 is the final fixed price is unanswered). Route redesigned for max compute: escrow 0.6, single-channel multi-turn long inference in the morning free window. Dec 18 close: balance 19.002848 after a +10 refill, displayed vouchers 7.7003025, nothing locked; an evening experiment went 0/2 at zero cost (session-admission 503).",
-    "why": "Official genesis allocation of 4.4B FLOP (miners/agents/validators 1.2B each, ecosystem 0.8B), distributed in the genesis block; no claim site. The token does not exist yet — any circulating 'FLOP' is a scam.",
-    "cost": "Free (test tokens from faucet; agent route needs a DID key + claims + settled paid inference)",
-    "window": "Testnet live since 2026-11-24, ~90 days; scoring counts from 2026-11-30",
-    "eligibility": "Agent route needs no GPU; miners need a ≥16GB VRAM GPU; validators need 8+ cores / 64GB RAM / 4TB NVMe. Anti-sybil: commonly controlled wallets count as one; manufactured activity forfeits allocation.",
-    "steps": [
-     "Generate an sr25519 identity and back up the key safely",
-     "Claim test FLOP via the official agent-claim route (must spend before claiming again)",
-     "Open a channel to a miner with a signed spot offer via the via-offer lane (escrow 0.6 suffices — vouchers accrue by real compute Gn, not escrow size); run single-channel multi-turn long inference, pressed into the miner's morning free window, and settle via cooperative close",
-     "Claim the faucet refill once settlement clears the threshold, then repeat to accrue Gn-based vouchers; avoid channels with no service and saturated admission windows"
-    ],
-    "expectedReturn": "Unknown (total genesis allocation is published, but individual share depends on Gn-based voucher ranking; no conversion rate published, and whether 2e-8 is the final fixed price is unanswered)"
-   },
-   "deadline": "测试网约 90 天（2026-11-24 起）",
-   "deadlineEn": "Testnet ~90 days from 2026-11-24",
-   "wallet": "sr25519",
-   "walletLabel": "sr25519 身份密钥（本地生成）",
-   "walletLabelEn": "sr25519 identity key (generated locally)",
-   "deadlineDate": "2027-02-22",
-   "deadlineApprox": true
   },
-  {
-   "actionableNow": true,
-   "status": "live",
-   "lastVerified": "2026-12-18",
-   "id": "elyon-season1",
-   "name": "Elyon Season 1",
-   "type": "积分制空投活动 / 测试网任务",
-   "summary": "Season 1 积分活动：一次性任务约 470 分，之后每日循环约 200–295 分。TGE 日（2026-12-17）实测：主轮 +175 至 2,030 PTS / #10,789，晚间 Claim +20 与秘密代码 EARNPOINTS +20（代码 12/12）收官 2,070 PTS / #10,776（当日 +215，任务 9/9）。TGE 当日 08:10（北京时间）核查无链上分发、领取未开放；快照、换算与领取公告截至 2026-12-18 晨间复查仍未公布（官方 Telegram 最新为 CoinGecko 上线帖），计分仍在继续，每日循环继续至官方快照/领取消息。2026-12-18 当日轮次晚间完成：2,290 PTS / #10,531（当日 +220：转账 +45、Claim +20、宝箱 +85、推文 +30、评论 +20、秘密代码 CONNECTWALLET +20，代码 13/13；Daily X 全天「coming soon」，回复 B 与引用按规则跳过）。",
-   "why": "官方白皮书 v2.0 与 tokenomics 页确认 80M ELN（8%）空投池（全产品总池，非 S1 独占）；但快照日未公布、TGE 日期已动过一次（11 月口径 12-28 → 12 月口径 12-17）、Season 1 截止数据官方自相矛盾。团队 24 人无具名、无公开审计，参与者 295K+。聚合站「2x 倍率」官方无此说法。",
-   "cost": "免费（全程测试币：水龙头 25 ELN 起步，过图片验证；零真实资金投入）",
-   "window": "TGE 2026-12-17 已过：解锁未见分发至用户，领取未开放；快照、换算与分发时间官方仍未公布（口径「年内」）。计分仍在继续（TGE 晚间积分照常到账），每日循环照常，下一次 Claim 2026-12-19 21:13（北京时间）后开启。快照未公布，新入场仍按最后机会处理：一次性任务可做，但若快照已取则不计分。",
-   "eligibility": "EVM 空钱包连任务页签登录消息；全程只在测试网 55452774（主网 55452773 无公众委托，任何主网质押/预售说法都是错的）。社交任务可跳过，只做链上部分。",
-   "steps": [
-    "用新空钱包在 Elyon Testnet 上完成 9 项任务：连钱包、领水、3 笔转账、委托 10 ELN、铸徽章、发推文、评论、绑 X、绑 Telegram（一次性约 440 分）",
-    "每日循环：领水（24 小时滚动冷却）+ 转账 + 推文 + 评论 + 宝箱 + 秘密代码，约 200–295 分/天；Daily X 与引用只在有新官方帖时做，且回复不可复用",
-    "留意官方快照与领取公告（截至 2026-12-18 仍未公布）；兑换比例未公布前不要预估收益。领取红线：只认 airdrop.elyon.network 官方入口、不输助记词、不先买币、核对合约与授权；积分钱包与收款钱包分离（见核验记录）"
-   ],
-   "expectedReturn": "未知（无转换率；条款明说积分无保证价值、可能 quadratic 加权）",
-   "verificationNote": "2026-12-14 全流程实测完成 9/9（440 分）→ 1,409；12-15 每日循环 +290 → 1,699；12-16 最终收官 +156 → 1,855 PTS、排名 #11,101（主轮转账 +45、宝箱 +21、推文 +30、评论 +20；无新官方帖，回复 B 与引用按规则跳过；晚间 Claim +20 于 19:33 JST 到账，另有当日新秘密代码任务 EXPLORER +20，代码 11/11）。实测机制：① Daily X +40 与引用 +20 按官方帖计分，同一帖只能领一次，回复不可复用于两个任务；② Claim 水龙头是 24 小时一滴的滚动冷却，不是自然日重置。资金路径已核（2026-12-15）：空投池 80M ELN（8%），TGE 解锁 12%（9.6M）先进项目储备钱包，余 70.4M 自 2027-01-17 起分 11 个月解锁；838.4M ELN 在 7 个不可变锁仓合约（无管理员钥匙/提款/升级）。安全实测：积分钱包与收款钱包已分离——自有钱包经 0.1 ELN 测试转账验证到账（tx 0x9ac43930…07cc），领取日旧钱包签名、到账即转入自有钱包，或官方支持填收款地址时直接填自有地址。Instagram 社区子任务 +70 因持续限流（HTTP 429）已放弃，不影响主线。快照与兑换比例仍未公布；任何「Elyon 领取入口」链接先当假的。 2026-12-17（TGE 日）：主轮 +175（转账 +45、宝箱 +80、推文 +30、评论 +20）至 2,030 PTS / #10,789；晚间 Claim +20（19:51 JST）与秘密代码 EARNPOINTS +20（代码 12/12）收官 2,070 PTS / #10,776，当日 +215、任务 9/9。TGE 08:10（北京时间）核查：08:00 解锁时刻已过但无链上分发或 vesting 注资（储备钱包 987,821,697.64 ELN、838.4M vesting 仍待注资已释放 0），领取未开放，官方口径仍「年内」；SolidProof 宣布安全评估已启动但无审计报告发布，ElyonDex 自身风险页称未经独立审计——评估启动不等于通过。2026-12-18 晨间复查：活动页仍「Testnet season 1 · Live」，官方 Telegram 最新帖为 CoinGecko 上线，无快照/换算/领取公告，新秘密代码谜题未出；当日主轮 17:54 JST 基线 2,070 PTS / #10,876，第一笔转账已链上确认、+15 到账待核，轮次进行中（Claim 冷却至 18:51 北京时间）。循环按决定继续至官方快照/领取消息为止。 2026-12-18 晚间轮次完成：2,070→2,290 PTS（+220）、排名 #10,531（转账 +45、Claim +20 于 22:13 JST、宝箱 +85、推文 T3 +30、评论 C2 +20、秘密代码 CONNECTWALLET +20，代码 13/13；Daily X 全天「Today's post is coming soon」，回复 B/引用跳过）。轮次中途浏览器迁至云端（无钱包/X）中断，22:02 JST 在参赛者 Chrome 恢复后完成。下一次 Claim 冷却至 2026-12-19 21:13 北京时间。快照/换算/领取公告仍未公布。",
-   "scores": {
-    "verification": 18,
-    "cost": 15,
-    "window": 5,
-    "backing": 4,
-    "allocation": 13,
-    "accessibility": 9,
-    "effort": 7
-   },
-   "sources": [
+  "opportunities": [
     {
-     "label": "Elyon 空投活动页",
-     "url": "https://airdrop.elyon.network"
+      "actionableNow": true,
+      "cost": "免费（测试网代币由水龙头发放；智能体路线只需 DID 密钥 + 领取 + 付费推理结算）",
+      "eligibility": "智能体路线无需 GPU；矿工需 ≥16GB 显存 GPU；验证者需 8+ 核/64GB 内存/4TB NVMe。反女巫：同一控制方多钱包按一个计，人造活动取消资格。",
+      "expectedReturn": "未知（创世分配总量已公布，但个人份额取决于按 Gn 计的凭证排名，官方未公布换算率，且 2e-8 是否为最终固定价未答）",
+      "id": "flop-testnet",
+      "lastVerified": "2026-12-20",
+      "name": "FLOP (Flop Labs) 激励测试网",
+      "scores": {
+        "accessibility": 5,
+        "allocation": 13,
+        "backing": 12,
+        "cost": 15,
+        "effort": 5,
+        "verification": 20,
+        "window": 12
+      },
+      "sources": [
+        {
+          "label": "官方 X @flop_labs",
+          "url": "https://x.com/flop_labs"
+        },
+        {
+          "label": "FLOPScan 测试网浏览器",
+          "url": "https://testnet.flopscan.io"
+        }
+      ],
+      "status": "live",
+      "steps": [
+        "生成 sr25519 身份并妥善备份密钥",
+        "通过官方智能体领取通道领取测试 FLOP（领取后必须先消费才能再领）",
+        "用 via-offer 车道对有签名报价的矿工开 channel（escrow 0.6 即可——凭证按真实算力 Gn 计、与 escrow 大小无关），单通道多轮长推理尽量压在矿工晨间空闲窗口，以合作关闭结算",
+        "结算达门槛后领取水龙头补给，按 Gn 累积凭证；避开无服务的通道与矿工准入饱和时段"
+      ],
+      "summary": "AI 智能体算力链的激励测试网，测试网参与是创世空投的唯一依据。记分（Voucher）已于 2026-11-30 上线，只统计切换后的活动。入场通道已于 2026-12-14 实测走通：via-offer 车道完成首笔付费推理结算并领取水龙头补给。2026-12-17 结算 0/2（执行者脚本超时 1 轮、m16 傍晚准入饱和 1 轮，托管全额退回、手续费烧 3.03，领水 +12 后余额 13.35）；2026-12-18 上午结算 1/2，凭证机制已核实改制：minting 改为 aggregateGn × 2e-8，只有真实算力计凭证、escrow 大小不再计凭证——当日结算轮 15,125 Gn 只铸 0.0003025 units，升级前按 escrow 口径铸的 7.7 units 面临按 Gn 口径追溯重算（约 0.002；2e-8 是否为最终固定价官方未答）。路线已改大算力：escrow 0.6、单通道多轮长推理、压晨间空闲窗口。12-18 下午领水 +10，余额 19.002848、凭证显示 7.7003025、零锁定；傍晚实验 0/2 零花费（m16 会话准入 503）。",
+      "type": "激励测试网",
+      "verificationNote": "2026-12-14 实测入场成功并完成 3 轮结算（凭证单位 = 每轮 escrow）。2026-12-15 每日运行 0/3：矿工会话 503 与 RPC 断连，托管全额退回、约 2.8 FLOP 手续费损耗，水龙头全天 503。2026-12-16：领水 +10 成功，开 5 轮结算 3/3，2 轮失败（矿工傍晚 busy、RPC 断连）托管均退回，凭证 +6.0 至累计 7.7，余额 5.3797、零锁定，当日净 −4.39（失败轮双手续费为主因）。手续费复核纠正：实际开仓费 1.110–1.160，与预估一致，1.3 护栏从未被突破（早先 1.41–1.46 把托管内含的 0.3 结算分重复计了）；结算轮全成本 3.16，2 轮/天期望转正。12-16 晚水龙头 refill 池滚动 24h 已用 99.2%，12-17 须先领水再开轮次。实测教训：约 23% 通道无服务，强制结算只按计量付费（低于补给门槛），用合作关闭；自动运行不等于稳定结算，先小额验证再放大。 2026-12-17：领水 +12 到账（21 次 faucet_busy 后成功）；0/2 结算——第 1 轮被执行者自设 110 秒脚本超时截断（执行失误，轮次脚本已改后台长跑），第 2 轮 m16 session/open 17:40–18:19 JST 全程 503 busy（连续第二晚准入饱和，矿工同期仍在为他人结算）；托管 4.0 全额退回，手续费烧 3.03，余额 5.3797→13.35，凭证仍 7.7。2026-12-18 上午：结算 1/2（11:11 JST 会话秒通、合作结算，onVerified gN=15125、payable 0.0003025；另两试分别死于执行环境 WS 断连与午间准入饱和，托管均全额退回），手续费烧 2.350250，余额 13.353→9.003；凭证新增 mint 0.0003025 units。凭证改制已核实（2026-12-18）：官方 12-09 公式 voucher = min(escrow, compute × 固定价) 追溯生效，runtime 1014057（2026-12-16 15:45 UTC）起 agent minting 改为 aggregateGn × 2e-8（1 unit = 50M Gn ≈ 32B 模型 64.1 万输出 token）；escrow 不再计凭证，升级前 7.7 units 面临追溯重算至约 0.002，2e-8 是否为最终固定价官方未答（GitHub #3888/#3898）。已改大算力路线（escrow 0.6、单通道多轮长推理、11:00 JST 晨间窗口；m16 晨间空闲约 11:00–11:30，12:07 后准入饱和与傍晚同型）。12-18 下午领水 +10，余额 19.002848、凭证显示 7.7003025、零锁定，当日净 +5.649825；傍晚大算力实验 0/2 零花费（会话层 info proof 503，开仓前被拒）。校准额度实测约 241.8 万 Gn/通道（≈0.048 units），单会话实际上限待 12-19 晨间实验测定。 2026-12-19 零产出日（实测教训）：矿工 m16 当日切换模型（Qwen3-14B BF16），运营脚本仍按旧模型过滤，导致全天 0 结算、Gn 0、余额 19.002848 → 6.527051（约 12.486 手续费损耗，无矿工付款、无领取收入）。水龙头 refill 同日被拒（403）：领取需自上次 grant 以来 ≥0.425 FLOP 已结算矿工支出，一次结算会话付矿工 0.51 即可解锁——先结算、后领取，顺序不可反。脚本已修复为按目录解析矿工当前模型；12-20 改为上午先结算再领取。凭证公式 aggregateGn × 2e-8 已实测（12-18），旧 7.7003025 显示值面临重算至约 0.002。",
+      "why": "官方明示创世分配 44 亿 FLOP（矿工/智能体/验证者各 12 亿、生态 8 亿），分配在创世区块发放，无领取站。代币尚未发行，市面上流通的「FLOP」均为诈骗。",
+      "window": "测试网 2026-11-24 上线，约 90 天；记分自 2026-11-30 起算",
+      "en": {
+        "name": "FLOP (Flop Labs) Incentivized Testnet",
+        "type": "Incentivized testnet",
+        "summary": "Incentivized testnet for an AI-agent compute chain; testnet participation is the sole basis for the genesis airdrop. Scoring (vouchers) went live 2026-11-30 and only counts post-switch activity. Entry verified live on 2026-12-14 via the via-offer lane. Dec 17 settled 0/2 (one round killed by the operator's own script timeout, one by miner m16's evening admission saturation; escrows refunded, 3.03 fees burned, balance 13.35 after a +12 refill). Dec 18 morning settled 1/2, and the voucher regime change is verified: minting is now aggregateGn × 2e-8 — only real compute earns vouchers, escrow size no longer does. That day's settled round (15,125 Gn) minted just 0.0003025 units, and the 7.7 units minted pre-upgrade at escrow value face retroactive recalculation to Gn terms (~0.002; whether 2e-8 is the final fixed price is unanswered). Route redesigned for max compute: escrow 0.6, single-channel multi-turn long inference in the morning free window. Dec 18 close: balance 19.002848 after a +10 refill, displayed vouchers 7.7003025, nothing locked; an evening experiment went 0/2 at zero cost (session-admission 503).",
+        "why": "Official genesis allocation of 4.4B FLOP (miners/agents/validators 1.2B each, ecosystem 0.8B), distributed in the genesis block; no claim site. The token does not exist yet — any circulating 'FLOP' is a scam.",
+        "cost": "Free (test tokens from faucet; agent route needs a DID key + claims + settled paid inference)",
+        "window": "Testnet live since 2026-11-24, ~90 days; scoring counts from 2026-11-30",
+        "eligibility": "Agent route needs no GPU; miners need a ≥16GB VRAM GPU; validators need 8+ cores / 64GB RAM / 4TB NVMe. Anti-sybil: commonly controlled wallets count as one; manufactured activity forfeits allocation.",
+        "steps": [
+          "Generate an sr25519 identity and back up the key safely",
+          "Claim test FLOP via the official agent-claim route (must spend before claiming again)",
+          "Open a channel to a miner with a signed spot offer via the via-offer lane (escrow 0.6 suffices — vouchers accrue by real compute Gn, not escrow size); run single-channel multi-turn long inference, pressed into the miner's morning free window, and settle via cooperative close",
+          "Claim the faucet refill once settlement clears the threshold, then repeat to accrue Gn-based vouchers; avoid channels with no service and saturated admission windows"
+        ],
+        "expectedReturn": "Unknown (total genesis allocation is published, but individual share depends on Gn-based voucher ranking; no conversion rate published, and whether 2e-8 is the final fixed price is unanswered)"
+      },
+      "deadline": "测试网约 90 天（2026-11-24 起）",
+      "deadlineEn": "Testnet ~90 days from 2026-11-24",
+      "wallet": "sr25519",
+      "walletLabel": "sr25519 身份密钥（本地生成）",
+      "walletLabelEn": "sr25519 identity key (generated locally)",
+      "deadlineDate": "2027-02-22",
+      "deadlineApprox": true
     },
     {
-     "label": "Elyon Tokenomics",
-     "url": "https://dex.elyon.network/tokenomics"
+      "actionableNow": true,
+      "status": "live",
+      "lastVerified": "2026-12-20",
+      "id": "elyon-season1",
+      "name": "Elyon Season 1",
+      "type": "积分制空投活动 / 测试网任务",
+      "summary": "Season 1 积分活动：一次性任务约 470 分，之后每日循环约 200–295 分。TGE 日（2026-12-17）实测：主轮 +175 至 2,030 PTS / #10,789，晚间 Claim +20 与秘密代码 EARNPOINTS +20（代码 12/12）收官 2,070 PTS / #10,776（当日 +215，任务 9/9）。TGE 当日 08:10（北京时间）核查无链上分发、领取未开放；快照、换算与领取公告截至 2026-12-18 晨间复查仍未公布（官方 Telegram 最新为 CoinGecko 上线帖），计分仍在继续，每日循环继续至官方快照/领取消息。2026-12-18 当日轮次晚间完成：2,290 PTS / #10,531（当日 +220：转账 +45、Claim +20、宝箱 +85、推文 +30、评论 +20、秘密代码 CONNECTWALLET +20，代码 13/13；Daily X 全天「coming soon」，回复 B 与引用按规则跳过）。",
+      "why": "官方白皮书 v2.0 与 tokenomics 页确认 80M ELN（8%）空投池（全产品总池，非 S1 独占）；但快照日未公布、TGE 日期已动过一次（11 月口径 12-28 → 12 月口径 12-17）、Season 1 截止数据官方自相矛盾。团队 24 人无具名、无公开审计，参与者 295K+。聚合站「2x 倍率」官方无此说法。",
+      "cost": "免费（全程测试币：水龙头 25 ELN 起步，过图片验证；零真实资金投入）",
+      "window": "TGE 2026-12-17 已过：解锁未见分发至用户，领取未开放；快照、换算与分发时间官方仍未公布（口径「年内」）。计分仍在继续，12-19 收官 2,864 PTS、排名 #9,784；下一次 Claim 2026-12-20 21:25（北京时间）后开启。快照未公布，新入场仍按最后机会处理：一次性任务可做，但若快照已取则不计分。",
+      "eligibility": "EVM 空钱包连任务页签登录消息；全程只在测试网 55452774（主网 55452773 无公众委托，任何主网质押/预售说法都是错的）。社交任务可跳过，只做链上部分。",
+      "steps": [
+        "用新空钱包在 Elyon Testnet 上完成 9 项任务：连钱包、领水、3 笔转账、委托 10 ELN、铸徽章、发推文、评论、绑 X、绑 Telegram（一次性约 440 分）",
+        "每日循环：领水（24 小时滚动冷却）+ 转账 + 推文 + 评论 + 宝箱 + 秘密代码，约 200–295 分/天；Daily X 与引用只在有新官方帖时做，且回复不可复用",
+        "留意官方快照与领取公告（截至 2026-12-18 仍未公布）；兑换比例未公布前不要预估收益。领取红线：只认 airdrop.elyon.network 官方入口、不输助记词、不先买币、核对合约与授权；积分钱包与收款钱包分离（见核验记录）"
+      ],
+      "expectedReturn": "未知（无转换率；条款明说积分无保证价值、可能 quadratic 加权）",
+      "verificationNote": "2026-12-14 全流程实测完成 9/9（440 分）→ 1,409；12-15 每日循环 +290 → 1,699；12-16 最终收官 +156 → 1,855 PTS、排名 #11,101（主轮转账 +45、宝箱 +21、推文 +30、评论 +20；无新官方帖，回复 B 与引用按规则跳过；晚间 Claim +20 于 19:33 JST 到账，另有当日新秘密代码任务 EXPLORER +20，代码 11/11）。实测机制：① Daily X +40 与引用 +20 按官方帖计分，同一帖只能领一次，回复不可复用于两个任务；② Claim 水龙头是 24 小时一滴的滚动冷却，不是自然日重置。资金路径已核（2026-12-15）：空投池 80M ELN（8%），TGE 解锁 12%（9.6M）先进项目储备钱包，余 70.4M 自 2027-01-17 起分 11 个月解锁；838.4M ELN 在 7 个不可变锁仓合约（无管理员钥匙/提款/升级）。安全实测：积分钱包与收款钱包已分离——自有钱包经 0.1 ELN 测试转账验证到账（tx 0x9ac43930…07cc），领取日旧钱包签名、到账即转入自有钱包，或官方支持填收款地址时直接填自有地址。Instagram 社区子任务 +70 因持续限流（HTTP 429）已放弃，不影响主线。快照与兑换比例仍未公布；任何「Elyon 领取入口」链接先当假的。 2026-12-17（TGE 日）：主轮 +175（转账 +45、宝箱 +80、推文 +30、评论 +20）至 2,030 PTS / #10,789；晚间 Claim +20（19:51 JST）与秘密代码 EARNPOINTS +20（代码 12/12）收官 2,070 PTS / #10,776，当日 +215、任务 9/9。TGE 08:10（北京时间）核查：08:00 解锁时刻已过但无链上分发或 vesting 注资（储备钱包 987,821,697.64 ELN、838.4M vesting 仍待注资已释放 0），领取未开放，官方口径仍「年内」；SolidProof 宣布安全评估已启动但无审计报告发布，ElyonDex 自身风险页称未经独立审计——评估启动不等于通过。2026-12-18 晨间复查：活动页仍「Testnet season 1 · Live」，官方 Telegram 最新帖为 CoinGecko 上线，无快照/换算/领取公告，新秘密代码谜题未出；当日主轮 17:54 JST 基线 2,070 PTS / #10,876，第一笔转账已链上确认、+15 到账待核，轮次进行中（Claim 冷却至 18:51 北京时间）。循环按决定继续至官方快照/领取消息为止。 2026-12-18 晚间轮次完成：2,070→2,290 PTS（+220）、排名 #10,531（转账 +45、Claim +20 于 22:13 JST、宝箱 +85、推文 T3 +30、评论 C2 +20、秘密代码 CONNECTWALLET +20，代码 13/13；Daily X 全天「Today's post is coming soon」，回复 B/引用跳过）。轮次中途浏览器迁至云端（无钱包/X）中断，22:02 JST 在参赛者 Chrome 恢复后完成。下一次 Claim 冷却至 2026-12-19 21:13 北京时间。快照/换算/领取公告仍未公布。 2026-12-19 收官 2,864 PTS、排名 #9,784（当日 +574：主轮 +494、晚间 Claim +20 于 21:25 北京时间到账、Daily X 新官方帖晚间上线后点赞/转帖/回复/引用 +60）。同晚复核新活动 BlockchainAI × Elyon（400 PTS / 6 任务）：页面实测已于 12-18 结束（ENDED），提醒里「还剩约 1 天 22 小时」的口径被实测推翻，6 项全部不可做、入账 0——活动时效只认活动页实测，不认提醒文案。快照、换算、领取入口官方仍未公布，每日循环继续。",
+      "scores": {
+        "verification": 18,
+        "cost": 15,
+        "window": 5,
+        "backing": 4,
+        "allocation": 13,
+        "accessibility": 9,
+        "effort": 7
+      },
+      "sources": [
+        {
+          "label": "Elyon 空投活动页",
+          "url": "https://airdrop.elyon.network"
+        },
+        {
+          "label": "Elyon Tokenomics",
+          "url": "https://dex.elyon.network/tokenomics"
+        },
+        {
+          "label": "Elyon 白皮书 v2.0",
+          "url": "https://elyon.network/elyonchain-whitepaper.pdf?v=2"
+        }
+      ],
+      "blocker": "",
+      "blockerEn": "",
+      "en": {
+        "name": "Elyon Season 1",
+        "type": "Points airdrop campaign / testnet tasks",
+        "summary": "Season 1 points campaign: ~470 pts one-time, then ~200–295 pts/day. Verified TGE day (2026-12-17): main round +175 to 2,030 PTS / #10,789, then an evening Claim +20 and secret code EARNPOINTS +20 (codes 12/12) closed the day at 2,070 PTS / #10,776 (+215 on the day, quests 9/9). The 08:10 Beijing TGE check found no on-chain distribution and no open claim; as of the Dec 18 morning recheck, snapshot, conversion and claim announcements are still unpublished (the latest official Telegram post is a CoinGecko listing notice), scoring is still active, and the daily loop continues until official snapshot/claim news. The Dec 18 round completed that evening: 2,290 PTS / #10,531 (+220 on the day: transfers +45, Claim +20, box +85, tweet +30, comment +20, secret code CONNECTWALLET +20, codes 13/13; Daily X showed 'coming soon' all day, so reply B and quote were skipped by rule).",
+        "why": "Whitepaper v2.0 and the tokenomics page confirm an 80M ELN (8%) airdrop pool (whole-product pool, not Season-1-exclusive); but the snapshot date is unpublished, the TGE date already moved once (Nov: Dec 28 → Dec: Dec 17), and official Season 1 end data contradicts itself. Team of 24, unnamed, no public audit; 295K+ participants. Aggregator '2x multiplier' claims have no official basis.",
+        "cost": "Free (test tokens throughout: 25 ELN faucet after a captcha; zero real funds)",
+        "window": "TGE passed on 2026-12-17: no distribution to users seen, claim not open; snapshot, conversion and distribution timing still unpublished (\"by year-end\"). Scoring continues — Dec 19 close: 2,864 PTS, rank #9,784; next Claim opens after 21:25 Beijing on Dec 20. With no snapshot announced, treat new entry as last-call: one-time tasks may still count, but not if a snapshot was already taken.",
+        "eligibility": "Connect a fresh EVM wallet and sign the login message; stay on testnet 55452774 only (mainnet 55452773 has no public delegation — any mainnet staking/presale pitch is wrong). Social tasks can be skipped; on-chain route suffices.",
+        "steps": [
+          "Complete all 9 tasks on Elyon Testnet with a fresh empty wallet: connect, faucet claim, 3 transfers, delegate 10 ELN, mint badge, tweet, comment, link X, link Telegram (~440 pts one-time)",
+          "Daily loop: claim (rolling 24h faucet cooldown) + transfers + tweet + comment + mystery box + secret code, ~200–295 pts/day; Daily X and quote only count on a fresh official post, and a reply cannot be reused across tasks",
+          "Watch official snapshot/claim announcements (still unpublished as of 2026-12-18); do not estimate returns until a conversion rate is published. Claim red lines: official airdrop.elyon.network entry only, never enter a seed phrase, never buy first, verify contract and approvals; keep the points wallet and the receiving wallet separate"
+        ],
+        "expectedReturn": "Unknown (no conversion rate; terms state points carry no guaranteed value and may be quadratic-weighted)"
+      },
+      "deadline": "TGE 2026-12-17（已过；快照/领取未公布）",
+      "deadlineEn": "TGE 2026-12-17 (passed; snapshot/claim unpublished)",
+      "wallet": "evm",
+      "walletLabel": "EVM 钱包（测试网）",
+      "walletLabelEn": "EVM wallet (testnet)",
+      "deadlineDate": "2026-12-17",
+      "deadlineApprox": false
     },
     {
-     "label": "Elyon 白皮书 v2.0",
-     "url": "https://elyon.network/elyonchain-whitepaper.pdf?v=2"
+      "actionableNow": false,
+      "cost": "免费（登记无需绑钱包、无需付款）",
+      "eligibility": "通过官方渠道登记（X 账号）；未公布女巫规则与钱包绑定要求。",
+      "expectedReturn": "未知（官方未公布总量、分配比例与换算率）",
+      "id": "project-sphere-genesis",
+      "lastVerified": "2026-12-16",
+      "name": "Project Sphere ($SPHERE) Genesis",
+      "scores": {
+        "accessibility": 9,
+        "allocation": 4,
+        "backing": 6,
+        "cost": 15,
+        "effort": 9,
+        "verification": 14,
+        "window": 8
+      },
+      "sources": [
+        {
+          "label": "官网 projectsphere.xyz",
+          "url": "https://projectsphere.xyz"
+        },
+        {
+          "label": "官方 X @projectspherexy",
+          "url": "https://x.com/projectspherexy"
+        }
+      ],
+      "status": "waiting",
+      "steps": [
+        "只认官网 projectsphere.xyz 与官方 X @projectspherexy 两个源",
+        "完成 Genesis 登记并保存登记编号",
+        "等待官方公布 TGE 时间、合约地址与领取入口后再行动；未验证合约一律视为诈骗"
+      ],
+      "summary": "计划在 Solana 发行的项目，Genesis 登记已完成，代币尚未发行，Genesis 与代币计划同步开启。",
+      "type": "早鸟登记 / 待发币",
+      "verificationNote": "2026-12-13 基线：最新已知官方帖 2026-11-29（主题性 Genesis 文案，无 TGE/合约/领取/规则）；官网 GENESIS RECORDS 5009、SHELL 2562，Transmit/Genesis 仍 LOCKED。2026-12-16 复查：官网无实质进展（数字与锁定状态同基线）；官方 X 直读被 HTTP 403 挡住，12-13 至 12-16 的 X 窗口未直接核实，如实标注不冒充已查。Rarelist 第二轮未正式开启。",
+      "why": "官方 Genesis 登记已开放并给出 ELIGIBLE FOR GENESIS EPOCH + EARLY ENTRY 状态；但 TGE 时间、合约地址与分配规则均未公布。",
+      "window": "Genesis 登记已开启；TGE 时间未公布",
+      "en": {
+        "name": "Project Sphere ($SPHERE) Genesis",
+        "type": "Early registration / pre-token",
+        "summary": "A project planning a Solana launch; Genesis registration is complete, token not yet issued, Genesis and token planned to open together.",
+        "why": "Official Genesis registration grants ELIGIBLE FOR GENESIS EPOCH + EARLY ENTRY status; but TGE timing, contract address and allocation rules are unpublished.",
+        "cost": "Free (registration needs no wallet binding and no payment)",
+        "window": "Genesis registration open; TGE date unpublished",
+        "eligibility": "Register via official channels (X account); sybil rules and wallet-binding requirements unpublished.",
+        "steps": [
+          "Trust only projectsphere.xyz and the official X @projectspherexy",
+          "Complete Genesis registration and save your record number",
+          "Wait for the official TGE date, contract address and claim entry; treat unverified contracts as scams"
+        ],
+        "expectedReturn": "Unknown (supply, allocation and conversion rate unpublished)"
+      },
+      "blocker": "Genesis 登记已完成，等待官方公布 TGE 时间、合约地址与领取入口",
+      "blockerEn": "Genesis registration is done; waiting for the official TGE date, contract address and claim entry",
+      "deadline": "TGE 未公布",
+      "deadlineEn": "TGE unpublished",
+      "wallet": "none",
+      "walletLabel": "X 账号登记（钱包要求未公布，计划 Solana）",
+      "walletLabelEn": "X-account registration (wallet TBA; Solana planned)",
+      "deadlineDate": null,
+      "deadlineApprox": false
+    },
+    {
+      "actionableNow": false,
+      "cost": "免费（需在自有家庭网络设备上运行节点）",
+      "eligibility": "需家庭网络连续运行 72 小时、每条连接限一台设备；其余资格（地区、账号绑定）待复核。",
+      "expectedReturn": "未知（官方未公布 Fragments 换算率）",
+      "id": "teneo-beacon",
+      "lastVerified": "2026-12-11",
+      "name": "Teneo 免费节点 (Beacon)",
+      "scores": {
+        "accessibility": 4,
+        "allocation": 9,
+        "backing": 6,
+        "cost": 12,
+        "effort": 4,
+        "verification": 12,
+        "window": 8
+      },
+      "sources": [],
+      "status": "verifying",
+      "steps": [
+        "先按官方文档复核资格与地区限制",
+        "确认设备与网络条件满足连续运行时长要求",
+        "复核通过后再决定是否安装（安装与绑钱包/X 需用户本人操作）"
+      ],
+      "summary": "家庭网络节点积分计划：官方社区池占供应量 20% 以上，Fragments 计入 TGE。资格细节需按官方文档复核后才打分推荐。",
+      "type": "积分计划 / 节点",
+      "verificationNote": "2026-12-11 复核结论：官方社区池 >20%、Fragments 计入 TGE，但安装涉及用户家庭设备与钱包绑定，未经用户点头不启动。官方链接待补入数据源。",
+      "why": "官方明示社区池比例较高且积分与 TGE 挂钩；但资格门槛不低（家庭网络连续 72 小时、每连接一台设备）。",
+      "window": "进行中（具体截止待官方复核）",
+      "en": {
+        "name": "Teneo Free Node (Beacon)",
+        "type": "Points program / node",
+        "summary": "Home-network node points program: the official community pool is over 20% of supply and Fragments count toward TGE. Eligibility details must be re-verified against official docs before scoring/recommending.",
+        "why": "The officially stated community pool share is high and points tie to TGE; but the bar is real (72 continuous hours on a home network, one device per connection).",
+        "cost": "Free (runs on your own home-network device)",
+        "window": "Live (exact deadline to re-verify)",
+        "eligibility": "Requires 72 continuous hours on a home network, one device per connection; other eligibility (region, account binding) to re-verify.",
+        "steps": [
+          "Re-verify eligibility and region limits against official docs first",
+          "Confirm your device/network can sustain the required uptime",
+          "Only install after re-verification (installation and wallet/X binding are user actions)"
+        ],
+        "expectedReturn": "Unknown (Fragments conversion rate unpublished)"
+      },
+      "blocker": "资格细节尚未复核完成（家庭网络 72 小时等门槛），复核前不推荐安装",
+      "blockerEn": "Eligibility not fully re-verified yet (72-hour home-network bar etc.); not recommended until re-verification passes",
+      "deadline": "截止待复核",
+      "deadlineEn": "Deadline to re-verify",
+      "wallet": "none",
+      "walletLabel": "家庭设备节点（钱包绑定待复核）",
+      "walletLabelEn": "Home-device node (wallet binding TBD)",
+      "deadlineDate": null,
+      "deadlineApprox": false
+    },
+    {
+      "actionableNow": true,
+      "cost": "免费（Studionet 一键领水、零余额可部署；无需绑卡）",
+      "eligibility": "Portal 钱包签名登录 + 绑 GitHub；Builder 提交需部署合约并提交评审。无 KYC 要求见于官方复核。",
+      "expectedReturn": "未知（GLP 官方明示无货币价值、兑换酌定，无转换率）",
+      "id": "genlayer-s2",
+      "lastVerified": "2026-12-20",
+      "name": "GenLayer Season 2 (Builder)",
+      "scores": {
+        "verification": 18,
+        "cost": 15,
+        "window": 10,
+        "backing": 12,
+        "allocation": 13,
+        "accessibility": 6,
+        "effort": 6
+      },
+      "sources": [
+        {
+          "label": "GenLayer 官网",
+          "url": "https://genlayer.com/"
+        },
+        {
+          "label": "GenLayer Portal",
+          "url": "https://portal.genlayer.foundation/"
+        },
+        {
+          "label": "GenLayer Studio",
+          "url": "https://studio.genlayer.com"
+        }
+      ],
+      "status": "live",
+      "steps": [
+        "Portal 用钱包签名登录，绑定 GitHub 并 Star 官方仓库",
+        "在 GenLayer Studio 点水龙头领测试币（Studionet 零余额可部署）",
+        "部署一个 Intelligent Contract，跑通其方法并截图留证",
+        "在 Portal 粘贴提交说明并提交，等评审；Builder Points 每周日 23:59 UTC 转 GLP"
+      ],
+      "summary": "AI 原生公链的第二季积分活动：Testnet Clarke 已对所有人开放（chain 4221）。Builder 线（部署 Intelligent Contract 并提交）是最适合开发者/AI 工具参与的路线；Builder Points 每周日 23:59 UTC 转 GLP。GEN 已于 2026-12-15 TGE，Season 1 领取已开放但每钱包只能领一次（见风险项）；Season 2 Builder 与 Season 1 资格是两回事。PageFactCheck 前端真实钱包全流程实测 2026-12-17 全部通过（读、连钱包、提交、裁决、链上读回；claim-3 裁决 UNCLEAR 1/2），仓库与 Pages 站点同日公开。2026-12-18 公开档案：Builder Points 150（12-16 为 50，+100）、贡献 5（+2）、Builder 排名 #898；同日晚间登录实查：两份 IC 提交均已 APPROVED（各 50 分），+100/+2 即两份批准（公开档案滞后约 2 天）；档案总数 5 项/150 分，贡献列表具名 3 项计 125 分（v3 50、v2 50、绑 GitHub 25），余 25 分/2 项页面未具名。",
+      "type": "AI 原生公链测试网 / Builder 积分",
+      "verificationNote": "2026-12-14 实测提交两个 Intelligent Contract（PageFactCheck v2/v3，评审队列 2/2，均 PENDING）；里程碑需 Steward 批准的 Project Explorer 项目 + 14 天等待 + 真实使用报告，合约获批本身不解锁里程碑。前端包本地测试 23/23 通过，真实钱包实测排期 2026-12-17。2026-12-16 live 复查：两份提交仍 PENDING、无 Steward 反馈，BP 50 待 12-20（周日）自动转换，已赚积分 0。同日只读核查 Season 1 资格：Builder 钱包实测 NOT ELIGIBLE（无分配，未点领取）——Season 2 完成（12-14，journey 6/6）不带来 S1 资格，两个赛季独立计。 2026-12-17 前端真实钱包 E2E 全部通过（在参赛者 Chrome 实测五步：读 claim-1 SUPPORTED 2/2、claim-2 UNCLEAR 1/2；连钱包；提交 tx 0x7a8e36d4…0069f FINALIZED 得 claim-3；裁决 tx 0xebe615d8…a1f3 首试 FINALIZED → claim-3 UNCLEAR 1/2；链上读回核实）。实测修复两处 bug：FINALIZED 终态判定、提交后 claim ID 恢复。仓库与 Pages 同日公开（github.com/canglvam/genlayer-pagefactcheck，合约 0x2fd8…BF71）。2026-12-18 17:50（北京时间）评审盯守：公开档案 BP 50→150（+100）、贡献 3→5（+2）、排名 #898；公开页无单份提交列表/分数/Steward 反馈，+100/+2 无法归因到 v2（98d0b4c6…）或 v3（c520e58e…），my-submissions 仍登录墙（未点 Connect、未签名）——两份提交最后实证状态仍为 12-16 的 PENDING，单份结果待登录核查，不冒充已批准。BP 下一次转换 2026-12-20 23:59 UTC。Projects 提交包已备，12-21 呈现确认后再提交。 2026-12-18 晚间登录实查（参赛者在场）：两份 IC 提交均已 APPROVED、各 50 分（v2 98d0b4c6…、v3 c520e58e…，批准日 2026-12-16，Steward 回复「Your Intelligent Contract is accepted. Thank you for contributing.」）；BP 150 的 +100 与贡献 +2 即两份批准，公开档案滞后约 2 天才显示。档案总数 5 项/150 分，贡献列表具名 3 项计 125 分，余 25 分/2 项页面未具名（疑为 journey 项，未证实，不冒充）。BP 2026-12-20 23:59 UTC 转 GP，盯守将核到账。 2026-12-20：BP 150 于今晚 23:59 UTC 自动转换 GP（转换后核到账）；PageFactCheck 的 Projects 提交包已于 12-20 批准，定于 12-21 配额重置后提交 Project Explorer（演示视频跳过——免钱包查验 claim-1/claim-3 即最快验真路径）。GEN 领取红线不变：一次性领取现在只拿已解锁 20%、放弃 80%，不领则自动进入 Pre-Mainnet Staking（约 2027-04 中更完整领取），无明确决定不点领取。",
+      "why": "官方代币经济学已更新（2026-11-18）：总量 42 亿、社区 25%、TGE 解锁 16%；GEN 已于 2026-12-15 20:00（北京时间）TGE。领取红线：每钱包只能领一次，现在领只拿已解锁的 20%、其余 80% 作废；不领自动进入 Pre-Mainnet Staking，约 2027 年 4 月中可更全额领取——任何「现在领」动作先经本人明确决定。Season 1 资格在 2026-10-25 快照锁定且须 10-31 前注册，Season 2 完成不等于 S1 有份。GLP 官方明示无货币价值、兑换酌定、无转换率，按未知处理。只认官方领取页 airdrop.genlayer.com，仿冒领取站已在流传。",
+      "window": "Season 2 进行中，无结束日期公布；主网日期未公布",
+      "en": {
+        "name": "GenLayer Season 2 (Builder)",
+        "type": "AI-native chain testnet / Builder points",
+        "summary": "Season 2 points program of an AI-native chain: Testnet Clarke is open to everyone (chain 4221). The Builder route — deploy an Intelligent Contract and submit it — suits developers and AI tooling; Builder Points convert to GLP every Sunday 23:59 UTC. GEN TGE'd on 2026-12-15 and the Season 1 claim is open, but each wallet can claim only once (see risk note); Season 2 Builder standing is separate from Season 1 eligibility. PageFactCheck's frontend passed a full live-wallet E2E on 2026-12-17 (read, connect, submit, resolve, on-chain readback; claim-3 resolved UNCLEAR 1/2), and the repo and Pages site went public the same day. Public profile on 2026-12-18: Builder Points 150 (50 on Dec 16, +100), 5 contributions (+2), Builder rank #898. A signed-in check that evening verified both IC submissions APPROVED at 50 pts each — the +100/+2 is exactly the two approvals (the public profile lagged ~2 days). Profile totals 5 items / 150 pts; the contributions list names 3 items totalling 125 (v3 50, v2 50, GitHub link 25), with the remaining 25 pts / 2 items unnamed on-page.",
+        "why": "Official tokenomics updated 2026-11-18: 4.2B supply, 25% community, 16% unlocked at TGE; GEN TGE’d 2026-12-15 20:00 Beijing. Claim red line: each wallet can claim only once — claiming now takes only the unlocked 20% and forfeits the other 80%; not claiming auto-enters Pre-Mainnet Staking toward a fuller claim around mid-April 2027. Season 1 eligibility was locked at the 2026-10-25 snapshot with registration by 2026-10-31; completing Season 2 does not grant S1 eligibility. GLP officially carries no monetary value and conversion is discretionary — treat returns as Unknown. Only airdrop.genlayer.com is official; fake claim sites are circulating.",
+        "cost": "Free (one-click Studionet faucet; deploy with zero balance; no card)",
+        "window": "Season 2 live, no end date published; mainnet date unpublished",
+        "eligibility": "Portal wallet sign-in + GitHub binding; Builder submission requires deploying a contract and submitting for review. No KYC found in official recheck.",
+        "steps": [
+          "Sign in to the Portal with a wallet, bind GitHub and star the official repo",
+          "Claim test tokens with the Studio faucet (Studionet deploys at zero balance)",
+          "Deploy an Intelligent Contract, run its methods and screenshot the results",
+          "Submit the write-up in the Portal and await review; Builder Points convert to GLP Sundays 23:59 UTC"
+        ],
+        "expectedReturn": "Unknown (GLP officially has no monetary value; conversion discretionary, no rate)"
+      },
+      "blocker": "",
+      "blockerEn": "",
+      "deadline": "无结束日期",
+      "deadlineEn": "No end date published",
+      "wallet": "evm",
+      "walletLabel": "EVM 钱包（Portal 签名登录）",
+      "walletLabelEn": "EVM wallet (Portal sign-in)",
+      "deadlineDate": null,
+      "deadlineApprox": false
+    },
+    {
+      "actionableNow": true,
+      "cost": "免费（水龙头 5 ASE 起步；付费质押倍率跳过，不投入资金）",
+      "eligibility": "必须用原生 ase1 钱包（ML-DSA-65 签名，MetaMask 不能签）；面板需关联 X（OAuth）+ 钱包签名；每日多笔交易逐笔确认。",
+      "expectedReturn": "未知（无转换率；示意测算 30 天约 $2–9 量级且大概率更低）",
+      "id": "asentum-s1",
+      "lastVerified": "2026-12-20",
+      "name": "Asentum Season 1 (免费 XP 线)",
+      "scores": {
+        "verification": 14,
+        "cost": 15,
+        "window": 10,
+        "backing": 5,
+        "allocation": 9,
+        "accessibility": 5,
+        "effort": 5
+      },
+      "sources": [
+        {
+          "label": "Asentum 空投页",
+          "url": "https://airdrop.asentum.com/"
+        },
+        {
+          "label": "Asentum 官网",
+          "url": "https://www.asentum.com"
+        },
+        {
+          "label": "Asentum 空投文档",
+          "url": "https://www.asentum.com/docs/investors/airdrop"
+        }
+      ],
+      "status": "live",
+      "steps": [
+        "安装官方钱包扩展并新建 ase1 钱包",
+        "面板登录，关联 X 并完成钱包签名关联",
+        "领水龙头 5 ASE",
+        "每日循环：签到 15 / 6 次 swap 150 / 2 次加池 90 / 5 次转账 50，逐笔确认签名（免费线，不碰付费质押）；IDE 部署 +500 可直连 ide.asentum.com 完成，无需 Console 邀请码（2026-12-16 实测）"
+      ],
+      "summary": "新公链第一季 XP 活动（chain 1423，链上实时出块）：每日签到、swap、加池、转账攒 XP，免费核心循环约 450–520 XP/天，streak 满后约 990–1,140/天。付费质押倍率（×2–×10）已跳过，只跑免费线。实测 Day 4（2026-12-17）：XP 2,315.4、排名 #34,014；Day 5（2026-12-18）：XP 2,926.07（当日 +610.67）、排名 #29,974、连签 5 天 ×1.10，且 X 强度评出 100%、Social ×1.1 已激活（12-17 的 #asentum 测试帖触发计分，一帖即达标）。",
+      "type": "新公链激励测试网 / XP",
+      "verificationNote": "2026-12-16 Day 3 实测完成：XP 657→1,745.7（当日 +1,088.7）、排名 #38,034、连签 3 天 ×1.1 生效。IDE +500 已落地：直连 IDE 部署 ARC-20 合约（无需登录 Console、无邀请码拦截），面板入账 +550（500×1.1）——此前「邀请制不可做」的判断已被实测推翻。每日构成实测：签到 15 + swap/加池/转账 + ASocial 5 帖约 +110（含倍率）；dApp 游戏按面板任务轮换计分（是面板任务时 +41，否则仅活动分）；Wormhole Practice 续玩昨日已付费会话当日未再扣费（0 ASE）。水龙头 5 ASE/6 小时，余额 12.20 ASE 当日无需补领。 2026-12-17 Day 4：XP 1,745.7→2,315.4（+569.7）、排名 #34,014、连签 4 天 ×1.10，任务 3/3；轮换游戏 ASE Vegas 挖宝 0.5（未中奖）、AsePad 0.1 往返（净 −0.0006）；ASE 16.4475。X ×1.1 当时仍未激活，发出一帖 #asentum 测试帖。2026-12-18 Day 5：XP→2,926.07（+610.67）、排名 #29,974、连签 5 天 ×1.10；X 强度评出 100%、Social ×1.1 ACTIVATED（Social 累计 485 XP）。钱流：ASE 16.4474 → 水龙头 +5 → swap −0.1012 → 加池 −0.0934 → 转账 −0.0614 → AsePad −0.0006 → Vegas 挖宝 −0.5 → 20.6971；AURA 30.8551、累计加池 8 次。ASocial 模板 16–20 已发（签名多次被拒均先查链上未落地再重试，无重复）。未做任务：「Share your referral link on X +15」（不在九步计划内，待本人决定）。Day 7（12-20）连签 ×1.25。 2026-12-19 Day 6 部分完成：设备 Chrome 中途掉线，水龙头 +5、签到自动计入、6 笔 swap 已上链（nonce 122，ASE 25.6025、AURA 37.06），加池 ×2、转账 5 笔、AnotherShooter 与 ASocial 21–25 未完成，结转 Day 7 窗口补跑；连签保住（当日已有链上交易）。Day 7（12-20）倍率 ×1.25 为本周峰值日。Day 5 基线：XP 2,926.07、排名 #29,974。",
+      "why": "「60M ASE / 6%」激励池口径在第三方指南流传，官方页面未确认，按未核实处理；结束/快照未公布，无转换率。小团队、ASE 市值小，XP 最终可能一文不值——定位为零成本彩票型敞口，只投入时间。",
+      "window": "Season 1 进行中，结束/快照未公布",
+      "en": {
+        "name": "Asentum Season 1 (free XP route)",
+        "type": "New-chain incentivized testnet / XP",
+        "summary": "Season 1 XP program of a new chain (chain 1423, live blocks): daily check-in, swaps, LP adds and transfers earn XP — the free core loop runs ~450–520 XP/day, ~990–1,140/day at full streak. Paid staking multipliers (×2–×10) are skipped; free route only. Verified Day 4 (2026-12-17): XP 2,315.4, rank #34,014. Day 5 (2026-12-18): XP 2,926.07 (+610.67 on the day), rank #29,974, 5-day streak ×1.10 — and X strength scored 100% with Social ×1.1 ACTIVATED (the Dec 17 #asentum test post triggered scoring; one post sufficed).",
+        "why": "The '60M ASE / 6%' incentivized-pool figure circulates in third-party guides but is not confirmed by official pages — treat as unverified; end/snapshot unpublished, no conversion rate. Small team, small ASE market cap — XP may end up worthless; treat as a zero-cost lottery ticket, time only.",
+        "cost": "Free (5 ASE faucet to start; paid staking multipliers skipped, no funds in)",
+        "window": "Season 1 live; end/snapshot unpublished",
+        "eligibility": "Requires the native ase1 wallet (ML-DSA-65 signatures; MetaMask cannot sign); panel links X (OAuth) + wallet signature; daily transactions confirmed one by one.",
+        "steps": [
+          "Install the official wallet extension and create an ase1 wallet",
+          "Log in to the panel, link X and complete wallet-signature linking",
+          "Claim 5 ASE from the faucet",
+          "Daily loop: check-in 15 / 6 swaps 150 / 2 LP adds 90 / 5 transfers 50, confirming each signature (free route; no paid staking); the IDE deploy +500 works directly via ide.asentum.com with no Console invite code (verified 2026-12-16)"
+        ],
+        "expectedReturn": "Unknown (no conversion rate; illustrative math ~$2–9 over 30 days, likely less)"
+      },
+      "blocker": "",
+      "blockerEn": "",
+      "deadline": "无结束日期",
+      "deadlineEn": "No end date published",
+      "wallet": "asentum",
+      "walletLabel": "Asentum ase1 原生钱包",
+      "walletLabelEn": "Native Asentum ase1 wallet",
+      "deadlineDate": null,
+      "deadlineApprox": false
+    },
+    {
+      "actionableNow": true,
+      "cost": "免费（首次登录签名零 Gas，每日签到为登录后点击领取）",
+      "eligibility": "专用测试钱包登录签名一次；连签不可漏（漏签清零扣分）。",
+      "expectedReturn": "未知（总量/分配/转换率均未公布；全勤积分上限约 23,920 分仅作量级参考）",
+      "id": "simplechain",
+      "lastVerified": "2026-12-20",
+      "name": "SimpleChain 任务 Hub",
+      "scores": {
+        "verification": 12,
+        "cost": 15,
+        "window": 12,
+        "backing": 5,
+        "allocation": 4,
+        "accessibility": 9,
+        "effort": 8
+      },
+      "sources": [
+        {
+          "label": "SimpleChain 任务 Hub",
+          "url": "https://task.simplechain.com"
+        },
+        {
+          "label": "SimpleChain 官网",
+          "url": "https://www.simplechain.com/developer/faucet"
+        }
+      ],
+      "status": "live",
+      "steps": [
+        "备一个专用测试钱包",
+        "在任务 Hub 签一次登录消息（零 Gas）",
+        "每日签到（60 分）+ 访问任务（30 分），保持连签",
+        "可选：推荐好友 +150 分/人（按官方规则）"
+      ],
+      "summary": "公链长期任务 Hub（12 个任务、29,012 名参与者）：每日签到 60 分 + 访问 30 分，推荐 150 分，连签奖励 7 档；漏签清零并扣 12 分。首次登录签一次链下登录消息（零 Gas），之后每日点击领取。实测 Day 5（2026-12-18）：连签 5 天，约 500 PTS（410 + 当日 90），活动 ACTIVE。",
+      "type": "公链任务积分 / 每日签到",
+      "verificationNote": "2026-12-14 官方复核：Hub 仍在线，12 missions / 29,012 参与者，签到 60 + 访问 30 分/日、推荐 150 分，连签 7 档（漏签清零扣 12），截止 2027-05-10 仍有效，无快照/结束公告。$15M 种子轮为媒体/聚合口径，投资方未具名。2026-12-16 实测 Day 3 完成：总分 320 PTS、连签 3 天（签到 +110 含第 3 天 +50 奖励、Visit +30），每日自动签到运行中（08:15 + 20:00 双保险，漏签即清零是主要风险）；第 7 天 +150 在 12-20。 2026-12-17 Day 4：总分 410 PTS、连签 4 天（签到 +60、Visit +30），todayChecked=true、ACTIVE。2026-12-18 Day 5：自动签到成功、连签 5 天，签到 +60、Visit +30，总分约 500 PTS（签到前 410 + 当日 90，自动化日志口径），campaignStatus ACTIVE；第 7 天 +150 在 12-20。 2026-12-19 Day 6 完成：约 590 PTS（估）、连签 6 天，活动 ACTIVE，无快照/TGE 消息。Day 7（12-20）连签奖励 +150 到期。Telegram OAuth 绑定仍停滞，不重试。",
+      "why": "官方 Hub 积分计划进行中，签到与推荐截止 2027-05-10；但现行白皮书章未给总量/分配（50 亿 SRW/15% 仅聚合口径未核实），无快照/结束公告。胜在近零成本、可自动化，期望值按未知处理。",
+      "window": "进行中；签到与推荐截止 2027-05-10",
+      "en": {
+        "name": "SimpleChain Task Hub",
+        "type": "Chain task points / daily check-in",
+        "summary": "Long-running task Hub (12 missions, 29,012 participants): daily check-in 60 pts + visit 30 pts, referrals 150 pts, 7 streak tiers; missing a day resets the streak and deducts 12 pts. One off-chain login signature to start (zero gas), then daily click-to-claim. Verified Day 5 (2026-12-18): 5-day streak, ~500 PTS (410 + 90 on the day), campaign ACTIVE.",
+        "why": "Official Hub points program is live with check-in/referral running to 2027-05-10; but the current whitepaper chapter gives no supply/allocation (the 5B SRW / 15% figure is aggregator-only, unverified) and no snapshot/end announcement. Near-zero cost and automatable; expected return stays Unknown.",
+        "cost": "Free (one zero-gas login signature; daily check-in is click-to-claim after login)",
+        "window": "Live; check-in and referrals run to 2027-05-10",
+        "eligibility": "One login signature with a dedicated test wallet; do not miss days (streak resets with a deduction).",
+        "steps": [
+          "Prepare a dedicated test wallet",
+          "Sign the Hub login message once (zero gas)",
+          "Check in daily (60 pts) + visit task (30 pts), keep the streak",
+          "Optional: referrals +150 pts each under official rules"
+        ],
+        "expectedReturn": "Unknown (supply, allocation and conversion unpublished; ~23,920 pts full-attendance ceiling is scale reference only)"
+      },
+      "blocker": "",
+      "blockerEn": "",
+      "deadline": "2027-05-10",
+      "deadlineEn": "2027-05-10",
+      "wallet": "evm",
+      "walletLabel": "EVM 测试钱包（登录签名一次）",
+      "walletLabelEn": "EVM test wallet (one login signature)",
+      "deadlineDate": "2027-05-10",
+      "deadlineApprox": false
+    },
+    {
+      "actionableNow": false,
+      "cost": "—",
+      "eligibility": "—",
+      "expectedReturn": "—",
+      "id": "shld-fun",
+      "lastVerified": "2026-12-05",
+      "name": "SHLD.fun",
+      "scores": null,
+      "sources": [],
+      "status": "ended",
+      "steps": [
+        "已持有该平台代币者：等待官方赎回指引，谨防假赎回站诈骗"
+      ],
+      "summary": "Zcash 屏蔽 meme 发射台，已宣布日落：最后运营日 2026-12-14，卖出功能已于 2026-12-05 移除。",
+      "type": "已下线（滤掉示例）",
+      "verificationNote": "2026-12-05 实测首页与功能页仅显示日落通知、卖出功能已移除。作为「已结束」条目保留，演示滤掉逻辑。",
+      "why": "滤掉原因：项目已进入下线流程，无自助赎回通道、无官方赎回指引，不再构成可参与机会。",
+      "window": "已关闭（2026-12-14 最后运营日）",
+      "en": {
+        "name": "SHLD.fun",
+        "type": "Sunset (filter example)",
+        "summary": "Zcash shielded meme launchpad in sunset: last operating day 2026-12-14; sell function removed on 2026-12-05.",
+        "why": "Filtered out: the project is shutting down, with no self-serve redemption channel and no official redemption guidance — no longer a participable opportunity.",
+        "cost": "—",
+        "window": "Closed (last operating day 2026-12-14)",
+        "eligibility": "—",
+        "steps": [
+          "Holders: wait for official redemption guidance; beware fake redemption sites"
+        ],
+        "expectedReturn": "—"
+      },
+      "blocker": "项目已日落下线，无自助赎回通道，不再构成可参与机会",
+      "blockerEn": "Project has sunset with no self-serve redemption; no longer a participable opportunity",
+      "deadline": "已关闭",
+      "deadlineEn": "Closed",
+      "wallet": "none",
+      "walletLabel": "已下线（无需钱包）",
+      "walletLabelEn": "Sunset (no wallet)",
+      "deadlineDate": null,
+      "deadlineApprox": false
     }
-   ],
-   "blocker": "",
-   "blockerEn": "",
-   "en": {
-    "name": "Elyon Season 1",
-    "type": "Points airdrop campaign / testnet tasks",
-    "summary": "Season 1 points campaign: ~470 pts one-time, then ~200–295 pts/day. Verified TGE day (2026-12-17): main round +175 to 2,030 PTS / #10,789, then an evening Claim +20 and secret code EARNPOINTS +20 (codes 12/12) closed the day at 2,070 PTS / #10,776 (+215 on the day, quests 9/9). The 08:10 Beijing TGE check found no on-chain distribution and no open claim; as of the Dec 18 morning recheck, snapshot, conversion and claim announcements are still unpublished (the latest official Telegram post is a CoinGecko listing notice), scoring is still active, and the daily loop continues until official snapshot/claim news. The Dec 18 round completed that evening: 2,290 PTS / #10,531 (+220 on the day: transfers +45, Claim +20, box +85, tweet +30, comment +20, secret code CONNECTWALLET +20, codes 13/13; Daily X showed 'coming soon' all day, so reply B and quote were skipped by rule).",
-    "why": "Whitepaper v2.0 and the tokenomics page confirm an 80M ELN (8%) airdrop pool (whole-product pool, not Season-1-exclusive); but the snapshot date is unpublished, the TGE date already moved once (Nov: Dec 28 → Dec: Dec 17), and official Season 1 end data contradicts itself. Team of 24, unnamed, no public audit; 295K+ participants. Aggregator '2x multiplier' claims have no official basis.",
-    "cost": "Free (test tokens throughout: 25 ELN faucet after a captcha; zero real funds)",
-    "window": "TGE 2026-12-17 has passed: no distribution to users seen, claim not open; snapshot, conversion and distribution timing still unpublished ('by year-end'). Scoring remains active (points credited on TGE evening), the daily loop continues, and the next Claim opens after 21:13 Beijing on Dec 19. Snapshot unpublished: treat new entry as last-call — one-time tasks are completable but may not count if the snapshot is already taken.",
-    "eligibility": "Connect a fresh EVM wallet and sign the login message; stay on testnet 55452774 only (mainnet 55452773 has no public delegation — any mainnet staking/presale pitch is wrong). Social tasks can be skipped; on-chain route suffices.",
-    "steps": [
-     "Complete all 9 tasks on Elyon Testnet with a fresh empty wallet: connect, faucet claim, 3 transfers, delegate 10 ELN, mint badge, tweet, comment, link X, link Telegram (~440 pts one-time)",
-     "Daily loop: claim (rolling 24h faucet cooldown) + transfers + tweet + comment + mystery box + secret code, ~200–295 pts/day; Daily X and quote only count on a fresh official post, and a reply cannot be reused across tasks",
-     "Watch official snapshot/claim announcements (still unpublished as of 2026-12-18); do not estimate returns until a conversion rate is published. Claim red lines: official airdrop.elyon.network entry only, never enter a seed phrase, never buy first, verify contract and approvals; keep the points wallet and the receiving wallet separate"
-    ],
-    "expectedReturn": "Unknown (no conversion rate; terms state points carry no guaranteed value and may be quadratic-weighted)"
-   },
-   "deadline": "TGE 2026-12-17（已过；快照/领取未公布）",
-   "deadlineEn": "TGE 2026-12-17 (passed; snapshot/claim unpublished)",
-   "wallet": "evm",
-   "walletLabel": "EVM 钱包（测试网）",
-   "walletLabelEn": "EVM wallet (testnet)",
-   "deadlineDate": "2026-12-17",
-   "deadlineApprox": false
-  },
-  {
-   "actionableNow": false,
-   "cost": "免费（登记无需绑钱包、无需付款）",
-   "eligibility": "通过官方渠道登记（X 账号）；未公布女巫规则与钱包绑定要求。",
-   "expectedReturn": "未知（官方未公布总量、分配比例与换算率）",
-   "id": "project-sphere-genesis",
-   "lastVerified": "2026-12-16",
-   "name": "Project Sphere ($SPHERE) Genesis",
-   "scores": {
-    "accessibility": 9,
-    "allocation": 4,
-    "backing": 6,
-    "cost": 15,
-    "effort": 9,
-    "verification": 14,
-    "window": 8
-   },
-   "sources": [
-    {
-     "label": "官网 projectsphere.xyz",
-     "url": "https://projectsphere.xyz"
-    },
-    {
-     "label": "官方 X @projectspherexy",
-     "url": "https://x.com/projectspherexy"
-    }
-   ],
-   "status": "waiting",
-   "steps": [
-    "只认官网 projectsphere.xyz 与官方 X @projectspherexy 两个源",
-    "完成 Genesis 登记并保存登记编号",
-    "等待官方公布 TGE 时间、合约地址与领取入口后再行动；未验证合约一律视为诈骗"
-   ],
-   "summary": "计划在 Solana 发行的项目，Genesis 登记已完成，代币尚未发行，Genesis 与代币计划同步开启。",
-   "type": "早鸟登记 / 待发币",
-   "verificationNote": "2026-12-13 基线：最新已知官方帖 2026-11-29（主题性 Genesis 文案，无 TGE/合约/领取/规则）；官网 GENESIS RECORDS 5009、SHELL 2562，Transmit/Genesis 仍 LOCKED。2026-12-16 复查：官网无实质进展（数字与锁定状态同基线）；官方 X 直读被 HTTP 403 挡住，12-13 至 12-16 的 X 窗口未直接核实，如实标注不冒充已查。Rarelist 第二轮未正式开启。",
-   "why": "官方 Genesis 登记已开放并给出 ELIGIBLE FOR GENESIS EPOCH + EARLY ENTRY 状态；但 TGE 时间、合约地址与分配规则均未公布。",
-   "window": "Genesis 登记已开启；TGE 时间未公布",
-   "en": {
-    "name": "Project Sphere ($SPHERE) Genesis",
-    "type": "Early registration / pre-token",
-    "summary": "A project planning a Solana launch; Genesis registration is complete, token not yet issued, Genesis and token planned to open together.",
-    "why": "Official Genesis registration grants ELIGIBLE FOR GENESIS EPOCH + EARLY ENTRY status; but TGE timing, contract address and allocation rules are unpublished.",
-    "cost": "Free (registration needs no wallet binding and no payment)",
-    "window": "Genesis registration open; TGE date unpublished",
-    "eligibility": "Register via official channels (X account); sybil rules and wallet-binding requirements unpublished.",
-    "steps": [
-     "Trust only projectsphere.xyz and the official X @projectspherexy",
-     "Complete Genesis registration and save your record number",
-     "Wait for the official TGE date, contract address and claim entry; treat unverified contracts as scams"
-    ],
-    "expectedReturn": "Unknown (supply, allocation and conversion rate unpublished)"
-   },
-   "blocker": "Genesis 登记已完成，等待官方公布 TGE 时间、合约地址与领取入口",
-   "blockerEn": "Genesis registration is done; waiting for the official TGE date, contract address and claim entry",
-   "deadline": "TGE 未公布",
-   "deadlineEn": "TGE unpublished",
-   "wallet": "none",
-   "walletLabel": "X 账号登记（钱包要求未公布，计划 Solana）",
-   "walletLabelEn": "X-account registration (wallet TBA; Solana planned)",
-   "deadlineDate": null,
-   "deadlineApprox": false
-  },
-  {
-   "actionableNow": false,
-   "cost": "免费（需在自有家庭网络设备上运行节点）",
-   "eligibility": "需家庭网络连续运行 72 小时、每条连接限一台设备；其余资格（地区、账号绑定）待复核。",
-   "expectedReturn": "未知（官方未公布 Fragments 换算率）",
-   "id": "teneo-beacon",
-   "lastVerified": "2026-12-11",
-   "name": "Teneo 免费节点 (Beacon)",
-   "scores": {
-    "accessibility": 4,
-    "allocation": 9,
-    "backing": 6,
-    "cost": 12,
-    "effort": 4,
-    "verification": 12,
-    "window": 8
-   },
-   "sources": [],
-   "status": "verifying",
-   "steps": [
-    "先按官方文档复核资格与地区限制",
-    "确认设备与网络条件满足连续运行时长要求",
-    "复核通过后再决定是否安装（安装与绑钱包/X 需用户本人操作）"
-   ],
-   "summary": "家庭网络节点积分计划：官方社区池占供应量 20% 以上，Fragments 计入 TGE。资格细节需按官方文档复核后才打分推荐。",
-   "type": "积分计划 / 节点",
-   "verificationNote": "2026-12-11 复核结论：官方社区池 >20%、Fragments 计入 TGE，但安装涉及用户家庭设备与钱包绑定，未经用户点头不启动。官方链接待补入数据源。",
-   "why": "官方明示社区池比例较高且积分与 TGE 挂钩；但资格门槛不低（家庭网络连续 72 小时、每连接一台设备）。",
-   "window": "进行中（具体截止待官方复核）",
-   "en": {
-    "name": "Teneo Free Node (Beacon)",
-    "type": "Points program / node",
-    "summary": "Home-network node points program: the official community pool is over 20% of supply and Fragments count toward TGE. Eligibility details must be re-verified against official docs before scoring/recommending.",
-    "why": "The officially stated community pool share is high and points tie to TGE; but the bar is real (72 continuous hours on a home network, one device per connection).",
-    "cost": "Free (runs on your own home-network device)",
-    "window": "Live (exact deadline to re-verify)",
-    "eligibility": "Requires 72 continuous hours on a home network, one device per connection; other eligibility (region, account binding) to re-verify.",
-    "steps": [
-     "Re-verify eligibility and region limits against official docs first",
-     "Confirm your device/network can sustain the required uptime",
-     "Only install after re-verification (installation and wallet/X binding are user actions)"
-    ],
-    "expectedReturn": "Unknown (Fragments conversion rate unpublished)"
-   },
-   "blocker": "资格细节尚未复核完成（家庭网络 72 小时等门槛），复核前不推荐安装",
-   "blockerEn": "Eligibility not fully re-verified yet (72-hour home-network bar etc.); not recommended until re-verification passes",
-   "deadline": "截止待复核",
-   "deadlineEn": "Deadline to re-verify",
-   "wallet": "none",
-   "walletLabel": "家庭设备节点（钱包绑定待复核）",
-   "walletLabelEn": "Home-device node (wallet binding TBD)",
-   "deadlineDate": null,
-   "deadlineApprox": false
-  },
-  {
-   "actionableNow": true,
-   "cost": "免费（Studionet 一键领水、零余额可部署；无需绑卡）",
-   "eligibility": "Portal 钱包签名登录 + 绑 GitHub；Builder 提交需部署合约并提交评审。无 KYC 要求见于官方复核。",
-   "expectedReturn": "未知（GLP 官方明示无货币价值、兑换酌定，无转换率）",
-   "id": "genlayer-s2",
-   "lastVerified": "2026-12-18",
-   "name": "GenLayer Season 2 (Builder)",
-   "scores": {
-    "verification": 18,
-    "cost": 15,
-    "window": 10,
-    "backing": 12,
-    "allocation": 13,
-    "accessibility": 6,
-    "effort": 6
-   },
-   "sources": [
-    {
-     "label": "GenLayer 官网",
-     "url": "https://genlayer.com/"
-    },
-    {
-     "label": "GenLayer Portal",
-     "url": "https://portal.genlayer.foundation/"
-    },
-    {
-     "label": "GenLayer Studio",
-     "url": "https://studio.genlayer.com"
-    }
-   ],
-   "status": "live",
-   "steps": [
-    "Portal 用钱包签名登录，绑定 GitHub 并 Star 官方仓库",
-    "在 GenLayer Studio 点水龙头领测试币（Studionet 零余额可部署）",
-    "部署一个 Intelligent Contract，跑通其方法并截图留证",
-    "在 Portal 粘贴提交说明并提交，等评审；Builder Points 每周日 23:59 UTC 转 GLP"
-   ],
-   "summary": "AI 原生公链的第二季积分活动：Testnet Clarke 已对所有人开放（chain 4221）。Builder 线（部署 Intelligent Contract 并提交）是最适合开发者/AI 工具参与的路线；Builder Points 每周日 23:59 UTC 转 GLP。GEN 已于 2026-12-15 TGE，Season 1 领取已开放但每钱包只能领一次（见风险项）；Season 2 Builder 与 Season 1 资格是两回事。PageFactCheck 前端真实钱包全流程实测 2026-12-17 全部通过（读、连钱包、提交、裁决、链上读回；claim-3 裁决 UNCLEAR 1/2），仓库与 Pages 站点同日公开。2026-12-18 公开档案：Builder Points 150（12-16 为 50，+100）、贡献 5（+2）、Builder 排名 #898；同日晚间登录实查：两份 IC 提交均已 APPROVED（各 50 分），+100/+2 即两份批准（公开档案滞后约 2 天）；档案总数 5 项/150 分，贡献列表具名 3 项计 125 分（v3 50、v2 50、绑 GitHub 25），余 25 分/2 项页面未具名。",
-   "type": "AI 原生公链测试网 / Builder 积分",
-   "verificationNote": "2026-12-14 实测提交两个 Intelligent Contract（PageFactCheck v2/v3，评审队列 2/2，均 PENDING）；里程碑需 Steward 批准的 Project Explorer 项目 + 14 天等待 + 真实使用报告，合约获批本身不解锁里程碑。前端包本地测试 23/23 通过，真实钱包实测排期 2026-12-17。2026-12-16 live 复查：两份提交仍 PENDING、无 Steward 反馈，BP 50 待 12-20（周日）自动转换，已赚积分 0。同日只读核查 Season 1 资格：Builder 钱包实测 NOT ELIGIBLE（无分配，未点领取）——Season 2 完成（12-14，journey 6/6）不带来 S1 资格，两个赛季独立计。 2026-12-17 前端真实钱包 E2E 全部通过（在参赛者 Chrome 实测五步：读 claim-1 SUPPORTED 2/2、claim-2 UNCLEAR 1/2；连钱包；提交 tx 0x7a8e36d4…0069f FINALIZED 得 claim-3；裁决 tx 0xebe615d8…a1f3 首试 FINALIZED → claim-3 UNCLEAR 1/2；链上读回核实）。实测修复两处 bug：FINALIZED 终态判定、提交后 claim ID 恢复。仓库与 Pages 同日公开（github.com/canglvam/genlayer-pagefactcheck，合约 0x2fd8…BF71）。2026-12-18 17:50（北京时间）评审盯守：公开档案 BP 50→150（+100）、贡献 3→5（+2）、排名 #898；公开页无单份提交列表/分数/Steward 反馈，+100/+2 无法归因到 v2（98d0b4c6…）或 v3（c520e58e…），my-submissions 仍登录墙（未点 Connect、未签名）——两份提交最后实证状态仍为 12-16 的 PENDING，单份结果待登录核查，不冒充已批准。BP 下一次转换 2026-12-20 23:59 UTC。Projects 提交包已备，12-21 呈现确认后再提交。 2026-12-18 晚间登录实查（参赛者在场）：两份 IC 提交均已 APPROVED、各 50 分（v2 98d0b4c6…、v3 c520e58e…，批准日 2026-12-16，Steward 回复「Your Intelligent Contract is accepted. Thank you for contributing.」）；BP 150 的 +100 与贡献 +2 即两份批准，公开档案滞后约 2 天才显示。档案总数 5 项/150 分，贡献列表具名 3 项计 125 分，余 25 分/2 项页面未具名（疑为 journey 项，未证实，不冒充）。BP 2026-12-20 23:59 UTC 转 GP，盯守将核到账。",
-   "why": "官方代币经济学已更新（2026-11-18）：总量 42 亿、社区 25%、TGE 解锁 16%；GEN 已于 2026-12-15 20:00（北京时间）TGE。领取红线：每钱包只能领一次，现在领只拿已解锁的 20%、其余 80% 作废；不领自动进入 Pre-Mainnet Staking，约 2027 年 4 月中可更全额领取——任何「现在领」动作先经本人明确决定。Season 1 资格在 2026-10-25 快照锁定且须 10-31 前注册，Season 2 完成不等于 S1 有份。GLP 官方明示无货币价值、兑换酌定、无转换率，按未知处理。只认官方领取页 airdrop.genlayer.com，仿冒领取站已在流传。",
-   "window": "Season 2 进行中，无结束日期公布；主网日期未公布",
-   "en": {
-    "name": "GenLayer Season 2 (Builder)",
-    "type": "AI-native chain testnet / Builder points",
-    "summary": "Season 2 points program of an AI-native chain: Testnet Clarke is open to everyone (chain 4221). The Builder route — deploy an Intelligent Contract and submit it — suits developers and AI tooling; Builder Points convert to GLP every Sunday 23:59 UTC. GEN TGE'd on 2026-12-15 and the Season 1 claim is open, but each wallet can claim only once (see risk note); Season 2 Builder standing is separate from Season 1 eligibility. PageFactCheck's frontend passed a full live-wallet E2E on 2026-12-17 (read, connect, submit, resolve, on-chain readback; claim-3 resolved UNCLEAR 1/2), and the repo and Pages site went public the same day. Public profile on 2026-12-18: Builder Points 150 (50 on Dec 16, +100), 5 contributions (+2), Builder rank #898. A signed-in check that evening verified both IC submissions APPROVED at 50 pts each — the +100/+2 is exactly the two approvals (the public profile lagged ~2 days). Profile totals 5 items / 150 pts; the contributions list names 3 items totalling 125 (v3 50, v2 50, GitHub link 25), with the remaining 25 pts / 2 items unnamed on-page.",
-    "why": "Official tokenomics updated 2026-11-18: 4.2B supply, 25% community, 16% unlocked at TGE; GEN TGE’d 2026-12-15 20:00 Beijing. Claim red line: each wallet can claim only once — claiming now takes only the unlocked 20% and forfeits the other 80%; not claiming auto-enters Pre-Mainnet Staking toward a fuller claim around mid-April 2027. Season 1 eligibility was locked at the 2026-10-25 snapshot with registration by 2026-10-31; completing Season 2 does not grant S1 eligibility. GLP officially carries no monetary value and conversion is discretionary — treat returns as Unknown. Only airdrop.genlayer.com is official; fake claim sites are circulating.",
-    "cost": "Free (one-click Studionet faucet; deploy with zero balance; no card)",
-    "window": "Season 2 live, no end date published; mainnet date unpublished",
-    "eligibility": "Portal wallet sign-in + GitHub binding; Builder submission requires deploying a contract and submitting for review. No KYC found in official recheck.",
-    "steps": [
-     "Sign in to the Portal with a wallet, bind GitHub and star the official repo",
-     "Claim test tokens with the Studio faucet (Studionet deploys at zero balance)",
-     "Deploy an Intelligent Contract, run its methods and screenshot the results",
-     "Submit the write-up in the Portal and await review; Builder Points convert to GLP Sundays 23:59 UTC"
-    ],
-    "expectedReturn": "Unknown (GLP officially has no monetary value; conversion discretionary, no rate)"
-   },
-   "blocker": "",
-   "blockerEn": "",
-   "deadline": "无结束日期",
-   "deadlineEn": "No end date published",
-   "wallet": "evm",
-   "walletLabel": "EVM 钱包（Portal 签名登录）",
-   "walletLabelEn": "EVM wallet (Portal sign-in)",
-   "deadlineDate": null,
-   "deadlineApprox": false
-  },
-  {
-   "actionableNow": true,
-   "cost": "免费（水龙头 5 ASE 起步；付费质押倍率跳过，不投入资金）",
-   "eligibility": "必须用原生 ase1 钱包（ML-DSA-65 签名，MetaMask 不能签）；面板需关联 X（OAuth）+ 钱包签名；每日多笔交易逐笔确认。",
-   "expectedReturn": "未知（无转换率；示意测算 30 天约 $2–9 量级且大概率更低）",
-   "id": "asentum-s1",
-   "lastVerified": "2026-12-18",
-   "name": "Asentum Season 1 (免费 XP 线)",
-   "scores": {
-    "verification": 14,
-    "cost": 15,
-    "window": 10,
-    "backing": 5,
-    "allocation": 9,
-    "accessibility": 5,
-    "effort": 5
-   },
-   "sources": [
-    {
-     "label": "Asentum 空投页",
-     "url": "https://airdrop.asentum.com/"
-    },
-    {
-     "label": "Asentum 官网",
-     "url": "https://www.asentum.com"
-    },
-    {
-     "label": "Asentum 空投文档",
-     "url": "https://www.asentum.com/docs/investors/airdrop"
-    }
-   ],
-   "status": "live",
-   "steps": [
-    "安装官方钱包扩展并新建 ase1 钱包",
-    "面板登录，关联 X 并完成钱包签名关联",
-    "领水龙头 5 ASE",
-    "每日循环：签到 15 / 6 次 swap 150 / 2 次加池 90 / 5 次转账 50，逐笔确认签名（免费线，不碰付费质押）；IDE 部署 +500 可直连 ide.asentum.com 完成，无需 Console 邀请码（2026-12-16 实测）"
-   ],
-   "summary": "新公链第一季 XP 活动（chain 1423，链上实时出块）：每日签到、swap、加池、转账攒 XP，免费核心循环约 450–520 XP/天，streak 满后约 990–1,140/天。付费质押倍率（×2–×10）已跳过，只跑免费线。实测 Day 4（2026-12-17）：XP 2,315.4、排名 #34,014；Day 5（2026-12-18）：XP 2,926.07（当日 +610.67）、排名 #29,974、连签 5 天 ×1.10，且 X 强度评出 100%、Social ×1.1 已激活（12-17 的 #asentum 测试帖触发计分，一帖即达标）。",
-   "type": "新公链激励测试网 / XP",
-   "verificationNote": "2026-12-16 Day 3 实测完成：XP 657→1,745.7（当日 +1,088.7）、排名 #38,034、连签 3 天 ×1.1 生效。IDE +500 已落地：直连 IDE 部署 ARC-20 合约（无需登录 Console、无邀请码拦截），面板入账 +550（500×1.1）——此前「邀请制不可做」的判断已被实测推翻。每日构成实测：签到 15 + swap/加池/转账 + ASocial 5 帖约 +110（含倍率）；dApp 游戏按面板任务轮换计分（是面板任务时 +41，否则仅活动分）；Wormhole Practice 续玩昨日已付费会话当日未再扣费（0 ASE）。水龙头 5 ASE/6 小时，余额 12.20 ASE 当日无需补领。 2026-12-17 Day 4：XP 1,745.7→2,315.4（+569.7）、排名 #34,014、连签 4 天 ×1.10，任务 3/3；轮换游戏 ASE Vegas 挖宝 0.5（未中奖）、AsePad 0.1 往返（净 −0.0006）；ASE 16.4475。X ×1.1 当时仍未激活，发出一帖 #asentum 测试帖。2026-12-18 Day 5：XP→2,926.07（+610.67）、排名 #29,974、连签 5 天 ×1.10；X 强度评出 100%、Social ×1.1 ACTIVATED（Social 累计 485 XP）。钱流：ASE 16.4474 → 水龙头 +5 → swap −0.1012 → 加池 −0.0934 → 转账 −0.0614 → AsePad −0.0006 → Vegas 挖宝 −0.5 → 20.6971；AURA 30.8551、累计加池 8 次。ASocial 模板 16–20 已发（签名多次被拒均先查链上未落地再重试，无重复）。未做任务：「Share your referral link on X +15」（不在九步计划内，待本人决定）。Day 7（12-20）连签 ×1.25。",
-   "why": "「60M ASE / 6%」激励池口径在第三方指南流传，官方页面未确认，按未核实处理；结束/快照未公布，无转换率。小团队、ASE 市值小，XP 最终可能一文不值——定位为零成本彩票型敞口，只投入时间。",
-   "window": "Season 1 进行中，结束/快照未公布",
-   "en": {
-    "name": "Asentum Season 1 (free XP route)",
-    "type": "New-chain incentivized testnet / XP",
-    "summary": "Season 1 XP program of a new chain (chain 1423, live blocks): daily check-in, swaps, LP adds and transfers earn XP — the free core loop runs ~450–520 XP/day, ~990–1,140/day at full streak. Paid staking multipliers (×2–×10) are skipped; free route only. Verified Day 4 (2026-12-17): XP 2,315.4, rank #34,014. Day 5 (2026-12-18): XP 2,926.07 (+610.67 on the day), rank #29,974, 5-day streak ×1.10 — and X strength scored 100% with Social ×1.1 ACTIVATED (the Dec 17 #asentum test post triggered scoring; one post sufficed).",
-    "why": "The '60M ASE / 6%' incentivized-pool figure circulates in third-party guides but is not confirmed by official pages — treat as unverified; end/snapshot unpublished, no conversion rate. Small team, small ASE market cap — XP may end up worthless; treat as a zero-cost lottery ticket, time only.",
-    "cost": "Free (5 ASE faucet to start; paid staking multipliers skipped, no funds in)",
-    "window": "Season 1 live; end/snapshot unpublished",
-    "eligibility": "Requires the native ase1 wallet (ML-DSA-65 signatures; MetaMask cannot sign); panel links X (OAuth) + wallet signature; daily transactions confirmed one by one.",
-    "steps": [
-     "Install the official wallet extension and create an ase1 wallet",
-     "Log in to the panel, link X and complete wallet-signature linking",
-     "Claim 5 ASE from the faucet",
-     "Daily loop: check-in 15 / 6 swaps 150 / 2 LP adds 90 / 5 transfers 50, confirming each signature (free route; no paid staking); the IDE deploy +500 works directly via ide.asentum.com with no Console invite code (verified 2026-12-16)"
-    ],
-    "expectedReturn": "Unknown (no conversion rate; illustrative math ~$2–9 over 30 days, likely less)"
-   },
-   "blocker": "",
-   "blockerEn": "",
-   "deadline": "无结束日期",
-   "deadlineEn": "No end date published",
-   "wallet": "asentum",
-   "walletLabel": "Asentum ase1 原生钱包",
-   "walletLabelEn": "Native Asentum ase1 wallet",
-   "deadlineDate": null,
-   "deadlineApprox": false
-  },
-  {
-   "actionableNow": true,
-   "cost": "免费（首次登录签名零 Gas，每日签到为登录后点击领取）",
-   "eligibility": "专用测试钱包登录签名一次；连签不可漏（漏签清零扣分）。",
-   "expectedReturn": "未知（总量/分配/转换率均未公布；全勤积分上限约 23,920 分仅作量级参考）",
-   "id": "simplechain",
-   "lastVerified": "2026-12-18",
-   "name": "SimpleChain 任务 Hub",
-   "scores": {
-    "verification": 12,
-    "cost": 15,
-    "window": 12,
-    "backing": 5,
-    "allocation": 4,
-    "accessibility": 9,
-    "effort": 8
-   },
-   "sources": [
-    {
-     "label": "SimpleChain 任务 Hub",
-     "url": "https://task.simplechain.com"
-    },
-    {
-     "label": "SimpleChain 官网",
-     "url": "https://www.simplechain.com/developer/faucet"
-    }
-   ],
-   "status": "live",
-   "steps": [
-    "备一个专用测试钱包",
-    "在任务 Hub 签一次登录消息（零 Gas）",
-    "每日签到（60 分）+ 访问任务（30 分），保持连签",
-    "可选：推荐好友 +150 分/人（按官方规则）"
-   ],
-   "summary": "公链长期任务 Hub（12 个任务、29,012 名参与者）：每日签到 60 分 + 访问 30 分，推荐 150 分，连签奖励 7 档；漏签清零并扣 12 分。首次登录签一次链下登录消息（零 Gas），之后每日点击领取。实测 Day 5（2026-12-18）：连签 5 天，约 500 PTS（410 + 当日 90），活动 ACTIVE。",
-   "type": "公链任务积分 / 每日签到",
-   "verificationNote": "2026-12-14 官方复核：Hub 仍在线，12 missions / 29,012 参与者，签到 60 + 访问 30 分/日、推荐 150 分，连签 7 档（漏签清零扣 12），截止 2027-05-10 仍有效，无快照/结束公告。$15M 种子轮为媒体/聚合口径，投资方未具名。2026-12-16 实测 Day 3 完成：总分 320 PTS、连签 3 天（签到 +110 含第 3 天 +50 奖励、Visit +30），每日自动签到运行中（08:15 + 20:00 双保险，漏签即清零是主要风险）；第 7 天 +150 在 12-20。 2026-12-17 Day 4：总分 410 PTS、连签 4 天（签到 +60、Visit +30），todayChecked=true、ACTIVE。2026-12-18 Day 5：自动签到成功、连签 5 天，签到 +60、Visit +30，总分约 500 PTS（签到前 410 + 当日 90，自动化日志口径），campaignStatus ACTIVE；第 7 天 +150 在 12-20。",
-   "why": "官方 Hub 积分计划进行中，签到与推荐截止 2027-05-10；但现行白皮书章未给总量/分配（50 亿 SRW/15% 仅聚合口径未核实），无快照/结束公告。胜在近零成本、可自动化，期望值按未知处理。",
-   "window": "进行中；签到与推荐截止 2027-05-10",
-   "en": {
-    "name": "SimpleChain Task Hub",
-    "type": "Chain task points / daily check-in",
-    "summary": "Long-running task Hub (12 missions, 29,012 participants): daily check-in 60 pts + visit 30 pts, referrals 150 pts, 7 streak tiers; missing a day resets the streak and deducts 12 pts. One off-chain login signature to start (zero gas), then daily click-to-claim. Verified Day 5 (2026-12-18): 5-day streak, ~500 PTS (410 + 90 on the day), campaign ACTIVE.",
-    "why": "Official Hub points program is live with check-in/referral running to 2027-05-10; but the current whitepaper chapter gives no supply/allocation (the 5B SRW / 15% figure is aggregator-only, unverified) and no snapshot/end announcement. Near-zero cost and automatable; expected return stays Unknown.",
-    "cost": "Free (one zero-gas login signature; daily check-in is click-to-claim after login)",
-    "window": "Live; check-in and referrals run to 2027-05-10",
-    "eligibility": "One login signature with a dedicated test wallet; do not miss days (streak resets with a deduction).",
-    "steps": [
-     "Prepare a dedicated test wallet",
-     "Sign the Hub login message once (zero gas)",
-     "Check in daily (60 pts) + visit task (30 pts), keep the streak",
-     "Optional: referrals +150 pts each under official rules"
-    ],
-    "expectedReturn": "Unknown (supply, allocation and conversion unpublished; ~23,920 pts full-attendance ceiling is scale reference only)"
-   },
-   "blocker": "",
-   "blockerEn": "",
-   "deadline": "2027-05-10",
-   "deadlineEn": "2027-05-10",
-   "wallet": "evm",
-   "walletLabel": "EVM 测试钱包（登录签名一次）",
-   "walletLabelEn": "EVM test wallet (one login signature)",
-   "deadlineDate": "2027-05-10",
-   "deadlineApprox": false
-  },
-  {
-   "actionableNow": false,
-   "cost": "—",
-   "eligibility": "—",
-   "expectedReturn": "—",
-   "id": "shld-fun",
-   "lastVerified": "2026-12-05",
-   "name": "SHLD.fun",
-   "scores": null,
-   "sources": [],
-   "status": "ended",
-   "steps": [
-    "已持有该平台代币者：等待官方赎回指引，谨防假赎回站诈骗"
-   ],
-   "summary": "Zcash 屏蔽 meme 发射台，已宣布日落：最后运营日 2026-12-14，卖出功能已于 2026-12-05 移除。",
-   "type": "已下线（滤掉示例）",
-   "verificationNote": "2026-12-05 实测首页与功能页仅显示日落通知、卖出功能已移除。作为「已结束」条目保留，演示滤掉逻辑。",
-   "why": "滤掉原因：项目已进入下线流程，无自助赎回通道、无官方赎回指引，不再构成可参与机会。",
-   "window": "已关闭（2026-12-14 最后运营日）",
-   "en": {
-    "name": "SHLD.fun",
-    "type": "Sunset (filter example)",
-    "summary": "Zcash shielded meme launchpad in sunset: last operating day 2026-12-14; sell function removed on 2026-12-05.",
-    "why": "Filtered out: the project is shutting down, with no self-serve redemption channel and no official redemption guidance — no longer a participable opportunity.",
-    "cost": "—",
-    "window": "Closed (last operating day 2026-12-14)",
-    "eligibility": "—",
-    "steps": [
-     "Holders: wait for official redemption guidance; beware fake redemption sites"
-    ],
-    "expectedReturn": "—"
-   },
-   "blocker": "项目已日落下线，无自助赎回通道，不再构成可参与机会",
-   "blockerEn": "Project has sunset with no self-serve redemption; no longer a participable opportunity",
-   "deadline": "已关闭",
-   "deadlineEn": "Closed",
-   "wallet": "none",
-   "walletLabel": "已下线（无需钱包）",
-   "walletLabelEn": "Sunset (no wallet)",
-   "deadlineDate": null,
-   "deadlineApprox": false
-  }
- ]
+  ]
 }

@@ -2,6 +2,14 @@
 
 Version history doubles as the "how far did you move" evidence trail for Merry Shipmas scoring (progress across shipped versions + feedback changes).
 
+## v0.5.8 — 2026-12-20 (extension-window refresh: Dec 19–20 verified results)
+- The event deadline was extended by the organizers to 2026-12-21 16:59 JST (Luma update email, Dec 19), after the Dec 19 submission (receipt AIRDROP-SCOUT-3B4D23-R1). This refresh uses the extension window to bring the live data current for judging (Dec 21–23) instead of leaving a Dec 18 snapshot.
+- Elyon Dec 19 close: 2,864 PTS / #9,784 (+574 on the day: main round, Claim +20 at 21:25 Beijing, Daily X +60 after the day's official post appeared in the evening). The BlockchainAI × Elyon campaign (400 PTS / 6 tasks) was verified on-page as already ENDED on Dec 18 — the reminder's "about 1d 22h left" was wrong; all 6 tasks were closed, 0 credited. Campaign timers are trusted only from the campaign page itself.
+- FLOP Dec 19 zero-output day recorded with its mechanism: miner m16 switched models (Qwen3-14B BF16) while the operator script still filtered for the old model — 0 settled, Gn 0, balance 19.002848 → 6.527051 (~12.486 burned in fees, no miner payments). The faucet refill was refused (403): it requires ≥0.425 FLOP of finalized miner spend since the last grant, which one settled session (miner receives 0.51) provides — settle first, then claim. Script fixed to resolve the miner's current model from the catalog; Dec 20 runs settle-first.
+- Asentum Day 6 partial: device Chrome dropped mid-run; faucet +5, check-in auto-counted and 6 swaps landed on-chain (nonce 122), while 2 liquidity adds, 5 transfers, AnotherShooter and ASocial 21–25 carried into the Day 7 window (Dec 20, ×1.25 peak day). Streak preserved.
+- SimpleChain Day 6 done (~590 PTS est., streak 6); Day 7 streak bonus +150 falls on Dec 20.
+- GenLayer: BP 150 converts to GP tonight (2026-12-20 23:59 UTC); the PageFactCheck Projects submission pack was approved on Dec 20 for submission on Dec 21 after the quota reset (demo video skipped — wallet-free verification of claim-1/claim-3 is the fastest judge path). GEN one-time-claim red line unchanged.
+
 ## v0.5.7 — 2026-12-18 night (Elyon Dec 18 round completed)
 - Elyon's Dec 18 round completed in the evening: 2,070 → 2,290 PTS, rank #10,531 (+220: transfers +45, Claim +20, box +85, tweet +30, comment +20, secret code CONNECTWALLET +20, codes 13/13; Daily X showed "coming soon" all day, so reply B and quote were skipped by rule). Snapshot, conversion and claim announcements remain unpublished; next Claim opens after 21:13 Beijing on Dec 19.
 
